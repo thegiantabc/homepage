@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>거인영어 | 성인영어회화 전문, 강동역 도보 5분</title>
+<meta name="description" content="성인영어회화 전문, 40강으로 완성하는 효율적이고 빈틈없는 영어회화. 강동역 도보 5분, 그룹과 1:1, 대표 직강.">
+<link rel="canonical" href="https://thegiantabc.com/">
+<meta name="theme-color" content="#111b31">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="거인영어">
+<meta property="og:url" content="https://thegiantabc.com/">
+<meta property="og:title" content="거인영어 | 성인영어회화 전문, 강동역 도보 5분">
+<meta property="og:description" content="성인영어회화 전문, 40강으로 완성하는 효율적이고 빈틈없는 영어회화. 강동역 도보 5분, 그룹과 1:1, 대표 직강.">
+<meta property="og:image" content="https://thegiantabc.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;900&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="page.css">
+<style>
+/* the rule above the teacher: a yellow neon tube */
+.about--neon { position: relative; }
+.about--neon::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--color-accent-2); box-shadow: 0 0 6px var(--color-accent), 0 0 18px color-mix(in oklab, var(--color-accent) 70%, transparent), 0 0 40px color-mix(in oklab, var(--color-accent) 40%, transparent); pointer-events: none; }
+/* the evening classes meet Mon/Wed or Tue/Thu: the two pairs glow softly in turn, without moving */
+.tt__board:first-child tbody tr:nth-child(n+3) td .m { animation: tt-twinkle 4s var(--ease-in-out) infinite; }
+.tt__board:first-child tbody tr:nth-child(n+3) td:nth-child(odd) .m { animation-delay: 2s; }
+@keyframes tt-twinkle { 0%, 50%, 100% { filter: brightness(0.85) drop-shadow(0 0 0 transparent) drop-shadow(0 0 0 transparent); } 25% { filter: brightness(1.15) drop-shadow(0 0 3px var(--color-accent)) drop-shadow(0 0 9px color-mix(in oklab, var(--color-accent) 60%, transparent)); } }
+/* the example calendar: the Mon/Wed team's class days light up, then the Tue/Thu team's; crossed-out days stay out */
+.cal__grid > span:not(.cal__x):not(:empty):is(:nth-child(7n+2), :nth-child(7n+4), :nth-child(7n+3), :nth-child(7n+5)) { animation: cal-team 6s linear infinite; }
+.cal__grid > span:not(.cal__x):not(:empty):is(:nth-child(7n+3), :nth-child(7n+5)) { animation-delay: 2s; }
+@keyframes cal-team { 0%, 9%, 18%, 27.9% { color: var(--color-accent-2); text-shadow: 0 0 4px var(--color-accent), 0 0 10px color-mix(in oklab, var(--color-accent) 70%, transparent), 0 0 20px color-mix(in oklab, var(--color-accent) 40%, transparent); } 4.5%, 13.5%, 22.5% { color: var(--color-accent); text-shadow: 0 0 2px color-mix(in oklab, var(--color-accent) 60%, transparent); } 28%, 100% { text-shadow: 0 0 0 transparent; } }
+/* after the two weekday teams, the Fri, Sat and Sun teams (once a week) ripple down their columns in blue; every light goes out at once, with no fade */
+.cal__grid > span { --r: 0; --c: 0; }
+.cal__grid > span:nth-child(n+15) { --r: 1; }
+.cal__grid > span:nth-child(n+22) { --r: 2; }
+.cal__grid > span:nth-child(n+29) { --r: 3; }
+.cal__grid > span:nth-child(n+36) { --r: 4; }
+.cal__grid > span:nth-child(7n) { --c: 1; }
+.cal__grid > span:nth-child(7n+1) { --c: 2; }
+.cal__grid > span:not(.cal__x):not(:empty):is(:nth-child(7n+6), :nth-child(7n), :nth-child(7n+1)) { animation: cal-wave 6s linear infinite; animation-delay: calc(4s + var(--c) * 0.5s + var(--r) * 0.1s); }
+@keyframes cal-wave { 0%, 7.4% { color: var(--color-mark-blue); text-shadow: 0 0 4px var(--color-mark-blue), 0 0 10px color-mix(in oklab, var(--color-mark-blue) 70%, transparent), 0 0 20px color-mix(in oklab, var(--color-mark-blue) 40%, transparent); } 7.5%, 100% { text-shadow: 0 0 0 transparent; } }
+/* line icons before each Recommended row, drawn in the row's own ink */
+.rows__ic { display: inline-block; width: 1.25em; height: 1.25em; margin-right: var(--space-xs); vertical-align: -0.24em; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+/* the menu strip never rests with an item half cut at its left edge */
+.nav__links { scroll-snap-type: x mandatory; }
+.nav__links a { scroll-snap-align: start; }
+.facts > li { position: relative; }
+.facts .tip__q { width: 20px; height: 20px; margin: 0 0 0 var(--space-2xs); vertical-align: super; }
+.facts .tip__body { right: auto; width: max-content; max-width: 100%; margin-top: 0; padding: var(--space-2xs) var(--space-xs); font-size: var(--text-xs); line-height: 1.4; }
+/* the consultation sheet: steps slide sideways inside the box, its buttons are compact, and the stop button stands apart on the right */
+.cform { position: relative; overflow: hidden; }
+.cform .step { position: relative; }
+.cform .btn { justify-content: center; min-width: 5.5rem; min-height: 44px; padding-inline: var(--space-lg); }
+/* the sheet reads as one quiet card: a step count with a hairline running out of it, a large question, an answer written on a single line, and the buttons on a ruled footer with the way forward at the right */
+.cform .cform__count { display: flex; align-items: center; gap: var(--space-md); margin: 0 0 var(--space-lg); font: var(--numeral-weight) var(--text-sm)/1.4 var(--font-display); font-variant-numeric: lining-nums tabular-nums; }
+.cform .cform__count::after { content: ""; flex: 1; border-top: var(--rule-hair) solid var(--color-rule); }
+.cform .cform__count + .step { margin-top: 0; }
+.cform .step > label, .cform .step > legend { max-width: 24ch; font-size: var(--text-xl); line-height: 1.3; letter-spacing: var(--tracking-display); text-wrap: balance; }
+.cform .step__hint { max-width: 44ch; color: var(--color-muted); }
+.cform input.field { min-height: 52px; margin-top: var(--space-lg); padding: 0; border-width: 0 0 var(--rule-hair); background: transparent; font-size: var(--text-lg); font-weight: 500; }
+.cform input.field:focus-visible { outline: 0; border-bottom-color: var(--color-accent); box-shadow: 0 1px 0 var(--color-accent); }
+.cform .chips + .visually-hidden + input.field { margin-top: var(--space-sm); }
+.cform .lv > label { line-height: 1.45; }
+.cform .step .step__nav { justify-content: flex-end; margin-top: var(--space-xl); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); }
+.cform .step .step__nav [data-prev] { margin-right: auto; }
+.cform .step .step__nav .btn--primary { order: 1; }
+.cform .direct { margin-top: var(--space-sm); text-align: right; }
+.cform [data-stop] { margin-left: 0; }
+/* forward and back are bare neon words, not boxes */
+.cform .btn[data-next], .cform .btn[data-more], .cform .btn[data-prev] { min-width: 0; padding-inline: 0; border-color: transparent; background: transparent; color: var(--color-accent-2); font-size: var(--text-md); text-shadow: 0 0 6px var(--color-accent), 0 0 18px color-mix(in oklab, var(--color-accent) 70%, transparent); transition: text-shadow var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.cform .btn[data-next]:hover, .cform .btn[data-more]:hover, .cform .btn[data-prev]:hover { border-color: transparent; background: transparent; text-shadow: 0 0 6px var(--color-accent), 0 0 18px var(--color-accent), 0 0 40px color-mix(in oklab, var(--color-accent) 40%, transparent); }
+/* the way out of the level check is the same bare word in a grey neon */
+.cform .btn[data-stop] { min-width: 0; margin-right: var(--space-md); padding-inline: 0; border-color: transparent; background: transparent; color: var(--color-ink-2); font-size: var(--text-md); text-shadow: 0 0 6px var(--color-muted), 0 0 18px color-mix(in oklab, var(--color-muted) 70%, transparent); transition: text-shadow var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.cform .btn[data-stop]:hover { border-color: transparent; background: transparent; text-shadow: 0 0 6px var(--color-muted), 0 0 18px var(--color-muted), 0 0 40px color-mix(in oklab, var(--color-muted) 40%, transparent); }
+.cform .field::placeholder { opacity: 0.55; }
+/* a dotted, curved arrow leads the eye from the first step to the sheet: sideways where the sheet stands beside the steps, downward where it stands below */
+.steps { position: relative; }
+.steps__go { position: absolute; left: 19.5rem; top: 0.6rem; width: calc(100% - 19.5rem + 20% + var(--gap-columns) * 1.2 - 8px); height: 2.5rem; pointer-events: none; }
+.steps__go svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.steps__go path { fill: none; stroke: var(--color-accent); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 1 7; vector-effect: non-scaling-stroke; }
+.steps__go-down { display: none; }
+.steps__go::after { content: ""; position: absolute; right: 0; top: 55%; width: 9px; height: 9px; border: solid var(--color-accent); border-width: 0 2px 2px 0; transform: translateY(-50%) rotate(-45deg); }
+@media (max-width: 60rem) {
+  .steps__go { left: 19rem; right: var(--space-md); top: 1.9rem; width: auto; height: calc(100% - 1.9rem + var(--space-xl) - 10px); }
+  .steps__go-side { display: none; }
+  .steps__go-down { display: block; }
+  .steps__go::after { left: 90%; right: auto; top: auto; bottom: 0; transform: translateX(-50%) rotate(45deg); }
+}
+@media (max-width: 40rem) {
+  .steps__go { left: auto; right: 0; width: 2.75rem; }
+  .steps > li:not(:first-child) { padding-right: 3.25rem; }
+}
+/* the app mosaic: the name under the pointer is a quiet label, and the boxes light up one at a time by themselves */
+#apps .apps > li { transform: scale(calc(1 + var(--k) * 0.5)); transition: transform 160ms var(--ease-out), opacity var(--dur-short) var(--ease-out), border-color 600ms var(--ease-in-out), background-color 600ms var(--ease-in-out), box-shadow 600ms var(--ease-in-out); }
+#apps .apps > li .apps__name { border-color: var(--color-rule); color: var(--color-ink-2); font-family: var(--font-body); font-weight: 500; }
+#apps .apps > li.is-on .apps__name { color: var(--color-ink); }
+#apps .apps > li.is-lit { z-index: var(--z-base); }
+#apps .apps > li.is-lit .apps__name { color: var(--color-ink); opacity: 1; visibility: visible; transition-duration: 600ms; }
+#apps .apps > li.is-lit { border-color: var(--color-accent-text); background: color-mix(in oklab, var(--color-accent) 30%, var(--color-paper-2)); box-shadow: 0 0 10px color-mix(in oklab, var(--color-accent) 35%, transparent); }
+/* the apps as a branching diagram: one root with the total, three branches by use, every name readable */
+#apps.appmap { display: block; grid-column: 1 / -1; min-width: 0; padding-block: var(--space-lg) 0; transform: none; }
+.appmap__root { display: inline-flex; align-items: baseline; flex-wrap: wrap; gap: 0 var(--space-xs); max-width: none; margin: 0; padding: var(--space-sm) var(--space-md); border: var(--rule-hair) solid var(--color-muted); background: var(--color-paper-2); color: var(--color-ink); font: var(--display-weight) var(--text-lg)/1.3 var(--font-display); }
+.appmap__root b { font: var(--numeral-weight) var(--text-2xl)/1 var(--font-display); font-variant-numeric: lining-nums tabular-nums; }
+.appmap__tree { margin-left: var(--space-lg); }
+.appmap__grp { --ty: calc(var(--space-xl) + 1.2rem); position: relative; display: grid; grid-template-columns: 13rem minmax(0, 1fr); column-gap: var(--gap-columns); row-gap: var(--space-md); align-items: start; padding: var(--space-xl) 0 var(--space-xs) var(--space-xl); }
+.appmap__grp::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: var(--rule-hair) solid var(--color-muted); }
+.appmap__grp:last-child::before { bottom: auto; height: var(--ty); }
+.appmap__grp::after { content: ""; position: absolute; left: 0; top: var(--ty); width: var(--space-lg); border-top: var(--rule-hair) solid var(--color-muted); }
+.appmap__head { display: flex; align-items: flex-start; gap: var(--space-sm); min-width: 0; }
+.appmap__n { flex: none; min-width: 1.15em; color: var(--color-ink); font: var(--numeral-weight) var(--text-3xl)/1 var(--font-display); letter-spacing: var(--tracking-display); font-variant-numeric: lining-nums tabular-nums; }
+.appmap__h { margin: 0; color: var(--color-ink); font: var(--display-weight) var(--text-lg)/1.3 var(--font-display); letter-spacing: var(--tracking-display); }
+.appmap__d { margin-top: var(--space-2xs); color: var(--color-muted); font-size: var(--text-sm); line-height: 1.5; }
+.appmap__list { display: flex; flex-wrap: wrap; gap: var(--space-xs); min-width: 0; margin: 0; padding: 0; list-style: none; }
+.appmap__list > li { padding: var(--space-xs) var(--space-sm); border: var(--rule-hair) solid var(--color-rule); background: var(--color-paper-2); color: var(--color-ink); font-size: var(--text-sm); font-weight: 500; line-height: 1.4; }
+@media (max-width: 40rem) {
+  .appmap__tree { margin-left: var(--space-sm); }
+  .appmap__grp { grid-template-columns: minmax(0, 1fr); padding-left: var(--space-lg); }
+  .appmap__grp::after { width: var(--space-sm); }
+}
+/* the apps as one moving line: the pointer's place across it slides the list, and the name under the pointer lights */
+#apps.appreel { display: block; grid-column: 1 / -1; min-width: 0; padding-block: 0; transform: none; }
+.appreel__bar { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-md); max-width: none; }
+.appreel__count { color: var(--color-ink); font: var(--display-weight) var(--text-lg)/1.3 var(--font-display); }
+.appreel__count b { margin-right: 0.1em; font: var(--numeral-weight) var(--text-2xl)/1 var(--font-display); font-variant-numeric: lining-nums tabular-nums; }
+.appreel__hint { color: var(--color-muted); font-size: var(--text-sm); white-space: nowrap; }
+.appreel__row { display: flex; gap: var(--space-xs); margin: var(--space-sm) 0 0; padding: var(--space-md) 0; list-style: none; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; border-block: var(--rule-hair) solid var(--color-rule); -webkit-mask-image: linear-gradient(to right, transparent, var(--color-ink) 6%, var(--color-ink) 94%, transparent); mask-image: linear-gradient(to right, transparent, var(--color-ink) 6%, var(--color-ink) 94%, transparent); }
+.appreel__row::-webkit-scrollbar { display: none; }
+.appreel__row > li { flex: none; padding: var(--space-sm) var(--space-md); border: var(--rule-hair) solid var(--color-rule); background: var(--color-paper-2); color: var(--color-ink-2); font: 700 var(--text-lg)/1.3 var(--font-display); white-space: nowrap; transition: color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
+.appreel__row > li:first-child { margin-left: 6%; }
+.appreel__row > li:last-child { margin-right: 6%; }
+.appreel__row > li.is-on { border-color: var(--color-accent-text); background: var(--color-paper-3); color: var(--color-ink); }
+@media (max-width: 40rem) { .appreel__row > li { font-size: var(--text-md); } }
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="nav"><div class="container nav__in">
+<a class="brand" href="#top">거인영어</a>
+<nav class="nav__links" aria-label="주요 메뉴"><a href="#fit">수업소개</a><a href="#app">학습 App</a><a href="#classes">등록안내</a><a href="#pricing">수강료</a><a href="#about">원장소개</a><a href="#consult">상담신청</a><a href="#contact">오시는 길</a></nav>
+<a class="btn btn--primary" href="#consult">상담 문의</a>
+</div></header>
+
+<main id="main">
+<section class="hero bg bg--nyc is-near" id="top"><div class="container hero__in">
+<div class="hero__text">
+<h1><span class="hero__pre">성인영어회화 전문</span> <span class="nb">40강 완성</span> <span class="nb">영어에 미쳐서 만든</span> <span class="nb">독보적 커리큘럼</span></h1>
+<p class="lead"><span class="nb">학교영어, 시험영어는 잊어라!</span> <span class="nb" style="white-space:normal">오로지 회화만을 위한, <span style="white-space:nowrap"><span class="d">회</span><span class="d">화</span><span class="d">전</span><span class="d">용</span></span> 강의</span> <span class="nb tip">8년의 업력, 350명 이상의 수강생<span class="tip__at"><button class="tip__q" type="button" aria-expanded="false" aria-label="기준 설명 보기">?</button><span class="tip__body" role="note">2020년 5월 정식 개업 이후 등록 기록이 있는 총 수강생 기준</span></span>이 검증</span></p>
+<div class="actions">
+<a class="btn btn--primary" href="#consult">카톡문의</a>
+<a class="btn btn--secondary" href="tel:01026765021">전화문의</a>
+<a class="btn btn--secondary" href="https://map.naver.com/p/entry/place/1650831309" target="_blank" rel="noopener">네이버 리뷰</a>
+</div>
+</div>
+<figure class="tt" id="timetable">
+<div class="tt__boards">
+<div class="tt__board"><table class="tt__grid"><caption class="visually-hidden">월요일부터 목요일까지 수업 시간표</caption><thead><tr><td class="tt__t"></td><th scope="col">월</th><th scope="col">화</th><th scope="col">수</th><th scope="col">목</th></tr></thead><tbody><tr><th scope="row">14:30</th><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td></tr><tr><th scope="row">16:30</th><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td></tr><tr><th scope="row">19:00</th><td data-k="group"><i class="m m--group" aria-hidden="true"></i><span class="visually-hidden">그룹수강</span></td><td data-k="group"><i class="m m--group" aria-hidden="true"></i><span class="visually-hidden">그룹수강</span></td><td data-k="group"><i class="m m--group" aria-hidden="true"></i><span class="visually-hidden">그룹수강</span></td><td data-k="group"><i class="m m--group" aria-hidden="true"></i><span class="visually-hidden">그룹수강</span></td></tr><tr><th scope="row">20:45</th><td data-k="group"><i class="m m--group" aria-hidden="true"></i><span class="visually-hidden">그룹수강</span></td><td data-k="group"><i class="m m--group" aria-hidden="true"></i><span class="visually-hidden">그룹수강</span></td><td data-k="group"><i class="m m--group" aria-hidden="true"></i><span class="visually-hidden">그룹수강</span></td><td data-k="group"><i class="m m--group" aria-hidden="true"></i><span class="visually-hidden">그룹수강</span></td></tr><tr class="is-night"><th scope="row">22:30</th><td data-k="night"><i class="m m--night" aria-hidden="true"></i><span class="visually-hidden">야간대학</span></td><td data-k="night"><i class="m m--night" aria-hidden="true"></i><span class="visually-hidden">야간대학</span></td><td data-k="night"><i class="m m--night" aria-hidden="true"></i><span class="visually-hidden">야간대학</span></td><td data-k="night"><i class="m m--night" aria-hidden="true"></i><span class="visually-hidden">야간대학</span></td></tr></tbody></table></div>
+<div class="tt__board"><table class="tt__grid"><caption class="visually-hidden">금요일, 토요일, 일요일 수업 시간표</caption><thead><tr><td class="tt__t"></td><th scope="col">금</th><td class="tt__t"></td><th scope="col">토</th><th scope="col">일</th></tr></thead><tbody><tr><th scope="row">13:30</th><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td><th scope="row" class="tt__mid">12:00</th><td data-k="group"><i class="m m--group" aria-hidden="true"></i><span class="visually-hidden">그룹수강</span></td><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td></tr><tr><th scope="row">15:30</th><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td><th scope="row" class="tt__mid">14:00</th><td data-k="group"><i class="m m--group" aria-hidden="true"></i><span class="visually-hidden">그룹수강</span></td><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td></tr><tr><th scope="row">17:30</th><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td><th scope="row" class="tt__mid">16:00</th><td data-k="group"><i class="m m--group" aria-hidden="true"></i><span class="visually-hidden">그룹수강</span></td><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td></tr><tr><th scope="row">19:30</th><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td><th scope="row" class="tt__mid">18:00</th><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td><td data-k="self"><i class="m m--self" aria-hidden="true"></i><span class="visually-hidden">자율수강</span></td></tr></tbody></table>
+<div class="tt__keys" role="group" aria-label="수업 종류만 골라 보기">
+<button class="key" type="button" aria-pressed="false" data-key="self"><i class="m m--self" aria-hidden="true"></i>자율수강<span class="key__tip">1:1로 진행되는 개인PT형식의 수업. 원하는 요일, 원하는 시간에 출석. 온라인으로 편리한 수강신청.</span></button>
+<button class="key" type="button" aria-pressed="false" data-key="group"><i class="m m--group" aria-hidden="true"></i>그룹수강<span class="key__tip">N:1로 진행되는 그룹수업. 정해진 요일/시간에(월수 또는 화목) 출석합니다. 평균 4<span class="tl">~</span>6인, 최대 8인으로 운영.</span></button>
+<button class="key" type="button" aria-pressed="false" data-key="night"><i class="m m--night" aria-hidden="true"></i>야간대학<span class="key__tip">그룹수강과 동일하나 심야에 진행되는 갓생수업. 야간대학 팀에만 드리는 다양한 혜택이 있습니다.</span></button>
+</div>
+</div>
+</div>
+</figure>
+</div>
+<div class="container"><figure class="hero__quote"><blockquote lang="en">“The limits of my language mean the limits of my world.”</blockquote><p class="hero__quote-ko" lang="ko">“내 언어의 한계는 곧 내 세계의 한계를 의미한다.”</p><figcaption lang="en">Ludwig Wittgenstein <span lang="ko">(루트비히 비트겐슈타인)</span></figcaption></figure></div>
+</section>
+
+<section class="sec bg bg--chicago" id="fit"><div class="container">
+<div class="rv rv--top">
+<h2 id="rv-h" lang="en">Reviews</h2>
+<div class="rv__view" data-rv role="region" aria-labelledby="rv-h" tabindex="0">
+<ul class="rv__track">
+<li class="rv__card"><blockquote>저는 영어 한 마디 하는 것도 부끄러워하던 사람이었는데, 지금은 나름의 뻔뻔함도 생겼습니다.</blockquote><p class="rv__src">네이버 h***님</p></li>
+<li class="rv__card"><blockquote>커리큘럼에 따라 굉장히 체계적으로 하나부터 열까지 알려주십니다.</blockquote><p class="rv__src">네이버 e***님</p></li>
+<li class="rv__card"><blockquote>회사에서 외국인이 발음이랑 인토네이션 등 제 영어가 원어민 같다고 살다 왔냐고 물어봐서 뿌듯했습니다.</blockquote><p class="rv__src">네이버 a***님</p></li>
+<li class="rv__card"><blockquote>영어 회화 초보인데도, 수준에 맞게 잘 가르쳐 주십니다!</blockquote><p class="rv__src">네이버 설***님</p></li>
+<li class="rv__card"><blockquote>매번 실패한 영어공부였는데, 드디어 이런 저를 구원해 줄 곳을 찾았습니다.</blockquote><p class="rv__src">네이버 c***님</p></li>
+<li class="rv__card"><blockquote>선생님은 학생의 수준을 잘 파악하시고 이해가 잘 되게 정말 맞춤형 교육을 잘해주세요.</blockquote><p class="rv__src">네이버 q***님</p></li>
+<li class="rv__card"><blockquote>영어공부의 패러다임을 바꿔준 수업. 학생 때 배웠던 영어공부랑 완전히 다른 체계로 가르쳐주십니다.</blockquote><p class="rv__src">네이버 오***님</p></li>
+<li class="rv__card"><blockquote>6개월 넘게 수업 들어보니 다들 진심으로 추천하는 이유가 있더라구요!</blockquote><p class="rv__src">네이버 y***님</p></li>
+<li class="rv__card"><blockquote>딱딱한 문법이 아니라, 바로 써먹을 수 있는 실용적인 꿀팁만 가득합니다.</blockquote><p class="rv__src">네이버 강***님</p></li>
+<li class="rv__card"><blockquote>거인영어에서 영어회화 공부를 시작한 지 1년이 넘은 지금은 이전과 다름을 많이 체감하고 있습니다.</blockquote><p class="rv__src">네이버 렁***님</p></li>
+<li class="rv__card"><blockquote>거인영어를 선택한 것은 올 한 해 제가 선택한 것들 중 단연코 최고입니다!</blockquote><p class="rv__src">네이버 m***님</p></li>
+<li class="rv__card"><blockquote>더 일찍 거인영어를 알고 수강했다면 좋았겠다 생각이 들어요.</blockquote><p class="rv__src">네이버 y***님</p></li>
+</ul>
+</div>
+<div class="rv__bar">
+<a class="rv__all" href="https://map.naver.com/p/entry/place/1650831309" target="_blank" rel="noopener">네이버에서 전체 리뷰 보기</a>
+<div class="rv__nav"><button class="rv__btn" type="button" data-rv-prev aria-label="이전 리뷰"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="rv__btn" type="button" data-rv-next aria-label="다음 리뷰"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</div>
+</div>
+<div class="fit">
+<div class="fit__col fit__col--yes">
+<h3 lang="en">Recommended</h3>
+<ul class="rows">
+<li><svg class="rows__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15a7 6 0 0 1 14 0z"/><path d="M17.5 12.8c1-2 4.5-2 4.5.4c0 1.2-1.2 1.8-4 1.8"/><path d="M7.5 15v3M14.5 15v3M4 15l-2 1"/><path d="M8 11.5l3-2.2 3 2.2"/></svg> 천천히 제대로 배우고 싶은 분</li>
+<li><svg class="rows__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 11h7M9 14.5h7M9 18h4"/></svg> 시험공부식 영어의 한계를 느끼는 분</li>
+<li><svg class="rows__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5c2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z"/><path d="M12 6.5v13"/></svg> 영어를 일상의 루틴이자 평생의 교양으로 하고 싶은 분</li>
+<li><svg class="rows__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7 2.5 2.5 7z"/><path d="M10 13L21 3"/></svg> 어학연수, 워킹 홀리데이, 이민을 생각 중이신 분</li>
+<li><svg class="rows__ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></svg> 컨퍼런스콜, 외국계 업무, 해외출장 시 업무력을 향상시킬 분</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section class="sec bg bg--la" id="course"><div class="container">
+<div class="head"><p class="head__q">처음이거나, 다시 시작한다면?</p><h2>Course No.1 - All in one 종합회화부터</h2><p class="lead">40강 완성. 회화의 모든 것을 한 번에 끝내는 강력한 구성</p></div>
+<div class="course">
+<div class="mtn">
+<svg class="mtn__art" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="mtn-shape"><path d="M0 1000V900L110 760L170 790L290 520L340 560L470 60L560 300L610 270L720 560L790 530L900 800L1000 880V1000Z"/></clipPath></defs><path class="mtn__far" d="M0 1000V650L100 560L230 700V1000ZM560 1000L760 380L830 470L900 400L1000 620V1000Z"/><g clip-path="url(#mtn-shape)"><rect class="mtn__zone mtn__zone--4" x="0" y="0" width="1000" height="250"/><rect class="mtn__zone mtn__zone--3" x="0" y="250" width="1000" height="250"/><rect class="mtn__zone mtn__zone--2" x="0" y="500" width="1000" height="250"/><rect class="mtn__zone mtn__zone--1" x="0" y="750" width="1000" height="250"/><path class="mtn__contour" d="M0 915Q480 865 1000 925M0 830Q480 780 1000 840M0 665Q480 615 1000 675M0 580Q480 530 1000 590M0 415Q480 365 1000 425M0 330Q480 280 1000 340"/><path class="mtn__shade" d="M470 60L560 300L610 270L720 560L790 530L900 800L1000 880V1000H495L520 780L455 560L500 330Z"/><path class="mtn__snow" d="M470 60L408 300L432 268L452 312L476 272L502 318L526 262L549 270Z"/><path class="mtn__cursor" d="M0 0H1000"/></g><path class="mtn__ridge" d="M0 900L110 760L170 790L290 520L340 560L470 60L560 300L610 270L720 560L790 530L900 800L1000 880"/><path class="mtn__trail" d="M120 965L300 900L180 830L420 760L330 680L560 610L430 520L600 440L470 370L540 300L455 220L490 140L470 64"/></svg>
+<div class="mtn__life" aria-hidden="true">
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="lf-pine" viewBox="0 0 16 24"><path d="M8 22v2"/><path style="fill:var(--color-paper-2)" d="M8 1L3 9h3L2 16h4.5L1 22h14l-5.5-6H14L10 9h3z"/></symbol>
+<symbol id="lf-tree" viewBox="0 0 18 24"><path d="M9 24v-9M9 19l3-3"/><path style="fill:var(--color-paper-2)" d="M9 2a5 5 0 0 1 5 4.5a4.5 4.5 0 0 1-1.5 8.5h-7a4.5 4.5 0 0 1-1.5-8.5A5 5 0 0 1 9 2z"/></symbol>
+<symbol id="lf-grass" viewBox="0 0 14 8"><path d="M2 8q0-4-1.5-6M5 8q0-5 .5-7.5M8 8q.5-4 2-6M11 8q.5-3 2.5-4.5"/></symbol>
+<symbol id="lf-rock" viewBox="0 0 16 9"><path style="fill:var(--color-paper-2)" d="M1 9l3-6 4-2 4 3 3 5z"/><path d="M8 1l1 4"/></symbol>
+<symbol id="lf-deer" viewBox="0 0 28 26"><ellipse cx="12" cy="14" rx="7" ry="3.5" fill="currentColor" stroke="none"/><path stroke-width="1.6" d="M7 16v9M10 17v8M15 17v8M18 16v9"/><path stroke-width="3" d="M17 13l4-7"/><path stroke-width="2.6" d="M21 6l4 1.5"/><path stroke-width="1.2" d="M20.5 5l-2-1.5M5 12l-1.5-1.5"/><path stroke-width="1" d="M21.5 5V1M21.5 3l2.5-2M21.5 3.5l-2.5-2"/></symbol>
+<symbol id="lf-fox" viewBox="0 0 28 16"><ellipse cx="14" cy="9" rx="6" ry="3" fill="currentColor" stroke="none"/><path stroke-width="1.4" d="M10 11v4M12.5 11.5v3.5M16 11.5v3.5M18.5 11v4"/><path fill="currentColor" stroke-width="1" d="M10 10L3 9l4-4.5V2l2.5 2.5L11 3v4z"/><path fill="currentColor" stroke-width="1" d="M19 8q5-5 8-2q-2 4-8 3z"/></symbol>
+<symbol id="lf-bear" viewBox="0 0 30 20"><ellipse cx="13" cy="10" rx="9" ry="6" fill="currentColor" stroke="none"/><circle cx="23" cy="9" r="4" fill="currentColor" stroke="none"/><circle cx="22" cy="5" r="1.5" fill="currentColor" stroke="none"/><path stroke-width="2.5" d="M26 10h2.5"/><path stroke-width="3.5" d="M7 13v5M12 14v4M17 14v4M21 13v5"/></symbol>
+<symbol id="lf-bird" viewBox="0 0 20 8"><path d="M1 4q4-4 9 1q5-5 9-1"/></symbol>
+</defs></svg>
+<svg class="mtn__us" viewBox="0 0 24 24"><path d="M1 0V24" fill="none" stroke="var(--color-ink)" stroke-width="1.5" stroke-linecap="round"/><rect x="2" y="1" width="20" height="10.5" fill="#B22234"/><path d="M2 3.25H22M2 6.25H22M2 9.25H22" fill="none" stroke="#fff" stroke-width="1.5"/><rect x="2" y="1" width="8.5" height="6" fill="#3C3B6E"/><g fill="#fff"><circle cx="4" cy="2.6" r=".55"/><circle cx="6.25" cy="2.6" r=".55"/><circle cx="8.5" cy="2.6" r=".55"/><circle cx="5.1" cy="4" r=".55"/><circle cx="7.4" cy="4" r=".55"/><circle cx="4" cy="5.4" r=".55"/><circle cx="6.25" cy="5.4" r=".55"/><circle cx="8.5" cy="5.4" r=".55"/></g></svg>
+<svg class="lf lf--tree" style="left:6%;top:94%"><use href="#lf-tree"/></svg>
+
+<svg class="lf lf--tree" style="left:38%;top:88%"><use href="#lf-tree"/></svg>
+
+
+
+
+
+
+<svg class="lf lf--grass" style="left:72%;top:98%"><use href="#lf-grass"/></svg>
+
+
+<svg class="lf lf--deer" style="left:52%;top:93%"><use href="#lf-deer"/></svg>
+<svg class="lf lf--fox" style="left:80%;top:85%"><use href="#lf-fox"/></svg>
+<svg class="lf lf--pine" style="left:27%;top:72%"><use href="#lf-pine"/></svg>
+
+
+
+
+<svg class="lf lf--pine" style="left:77%;top:73%"><use href="#lf-pine"/></svg>
+
+
+
+<svg class="lf lf--bear" style="left:64%;top:67%"><use href="#lf-bear"/></svg>
+
+
+<svg class="lf lf--rock" style="left:58%;top:36%"><use href="#lf-rock"/></svg>
+
+
+<svg class="lf lf--bird" style="left:72%;top:14%"><use href="#lf-bird"/></svg>
+
+
+</div>
+<span class="mtn__hiker" aria-hidden="true"><svg viewBox="0 0 24 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="5" r="3" fill="currentColor" stroke="none"/><path d="M12 9L10 19M9 10L5 11V18H9M10 19L15 24V30M10 19L7 25L5 30M12 12L18 16M19 10V30"/><g class="mtn__sweat"><path d="M7 -1q-1.5 2 0 2.8q1.5-.8 0-2.8z"/><path d="M13 -4q-1.5 2 0 2.8q1.5-.8 0-2.8z"/><path d="M19 -1q-1.5 2 0 2.8q1.5-.8 0-2.8z"/></g></svg></span>
+
+
+<ol class="stages" id="stages">
+<li><strong>1<span class="tl">~</span>10강</strong><p>기존의 잘못된 습관과 약점이 명확해지고,<br>무엇을 어떻게 연습해야 할지 분명해집니다.</p></li>
+<li><strong>11<span class="tl">~</span>20강</strong><p>문장형성과 발화의 원리가 이해되기 시작하며,<br>상황에 따른 응용발화가 가능해집니다.</p></li>
+<li><strong>21<span class="tl">~</span>30강</strong><p>학교 교육에서는 배울 수 없었던,<br>완전히 새로운 시각으로 영어라는 언어를 보게 됩니다.</p></li>
+<li><strong>31<span class="tl">~</span>40강</strong><p>앞선 30강에서 배운 것이 서로 이어지면서,<br>말로 꺼낼 수 있는 표현의 폭이 눈에 띄게 넓어집니다.</p></li>
+</ol>
+</div>
+</div>
+</div></section>
+
+<section class="sec bg bg--sf" id="method"><div class="container">
+<div class="head"><p class="head__q">“어디 살다 오셨어요?” 반드시 듣게 됩니다.</p><p class="head__q">어색한 발음? 파닉스 문제가 아닐 수 있습니다</p><h2>자동으로 스며드는 원어민의 발음원리</h2><p class="lead">악보식 발음관리 시스템</p></div>
+<div data-switch>
+<div class="seg" role="tablist" aria-label="Chunking 학습법 비교">
+<button role="tab" type="button" id="tab-before" aria-controls="spec-before" aria-selected="true">관리 전</button>
+<button role="tab" type="button" id="tab-after" aria-controls="spec-after" aria-selected="false" tabindex="-1">관리 후</button>
+</div>
+<div class="spec" role="tabpanel" id="spec-before" aria-labelledby="tab-before">
+<p class="spec__label">철자만 정확히 읽으면 그만? 그렇지 않습니다.</p>
+<p class="spec__line spec__line--plain" lang="en">I’m learning English for a better life, and I’ll try my best.</p>
+</div>
+<div class="spec" role="tabpanel" id="spec-after" aria-labelledby="tab-after">
+<p class="spec__label">한 문장을 읽더라도, 제대로.</p>
+<p class="spec__line" lang="en"><span class="fw">I’m</span> <span class="cw">learning</span> <span class="st"><span class="d">E</span><span class="d">N</span></span><span class="cw">glish</span> <span class="fw">for</span> <span class="fw fw--a">a</span> <span class="cw">better</span> <span class="cw">life,</span> <span class="fw">and</span> <span class="fw">I’ll</span> <span class="fw2">try</span> <span class="fw2">my</span> <span class="st"><span class="d">B</span><span class="d">E</span><span class="d">S</span><span class="d">T</span></span>.</p>
+</div>
+</div>
+<div class="course course--2" id="course2">
+<div class="course__head"><p class="head__q">숙련자와 40강 수료자는 이쪽으로</p><h3>Course No.2 - <span lang="en">Monthly 7 Topics</span></h3><p class="lead">매월 최신화되는 실전영어, 회화와 시사학습을 동시에</p></div>
+<div class="rv rv--months">
+<div class="rv__view" data-rv data-rv-now role="region" aria-label="월별 주제" tabindex="0">
+<ul class="rv__track">
+<li class="rv__card mo" data-ym="2026-09"><p class="mo__when"><span class="mo__m">9<span class="mo__u">월</span></span><span class="mo__y">2026</span></p><ul class="mo__list"><li>올여름, 역대급이었나</li><li>KTX·SRT 합친다고?</li><li>나고야 금메달 몇 개?</li><li>티켓 되팔면 불법?</li><li>코스피 7천, 실화?</li><li>돌반지 하나에 얼마?</li><li>로봇이 내 동료라면</li></ul></li>
+<li class="rv__card mo" data-ym="2026-10"><p class="mo__when"><span class="mo__m">10<span class="mo__u">월</span></span><span class="mo__y">2026</span></p><ul class="mo__list"><li>미국 금리와 내 대출</li><li>기름값에 상한선을?</li><li>아이폰 듀오, 살까?</li><li>미중 정상, 마주 앉다</li><li>야구장에 1,100만 명</li><li>올해 노벨상은 누구?</li><li>여수 섬박람회, 갈까?</li></ul></li>
+<li class="rv__card mo" data-ym="2026-11"><p class="mo__when"><span class="mo__m">11<span class="mo__u">월</span></span><span class="mo__y">2026</span></p><ul class="mo__list"><li>GPT-6, 뭐가 달라?</li><li>AI 버블, 터질까?</li><li>수출 1조 달러의 나라</li><li>중간선거, 누가 웃나</li><li>수능 날 멈추는 나라</li><li>한국시리즈 직관 썰</li><li>올해 김장, 얼마?</li></ul></li>
+<li class="rv__card mo" data-ym="2026-12"><p class="mo__when"><span class="mo__m">12<span class="mo__u">월</span></span><span class="mo__y">2026</span></p><ul class="mo__list"><li>역대 최대 IPO 등장</li><li>13월의 월급 챙기기</li><li>시급 1만 700원 시대</li><li>COP31, 지구의 숙제</li><li>올해의 단어는?</li><li>블프, 뭘 질렀나</li><li>올겨울 독감 주의보</li></ul></li>
+<li class="rv__card mo" data-ym="2027-01"><p class="mo__when"><span class="mo__m">1<span class="mo__u">월</span></span><span class="mo__y">2027</span></p><ul class="mo__list"><li>CES 2027 신상 구경</li><li>AI가 대신 일한다</li><li>새해, 뭐가 달라지나</li><li>2027 연휴, 며칠 쉬나</li><li>호날두, 1,000골 가나</li><li>이 노래, 표절일까</li><li>붉은 양의 해가 왔다</li></ul></li>
+</ul>
+</div>
+<div class="rv__bar">
+<div class="rv__nav"><button class="rv__btn" type="button" data-rv-prev aria-label="이전 달"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="rv__btn" type="button" data-rv-next aria-label="다음 달"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</div>
+</div>
+</div>
+<div class="app" id="app">
+<div class="app__text">
+<svg class="app__chill" hidden viewBox="0 0 400 200" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><g fill="var(--color-paper)"><path d="M40 186V80q0-12 12-12h6q12 0 12 12v60"/><path d="M70 140h290q10 0 10 10v18H70zM40 168h30M78 168v18M362 168v18"/><path d="M78 140q-4-22 16-24h36q16 2 12 24z"/><path d="M212 124H346L352 110Q358 107 360 114L358 138H212Z"/><path d="M214 120L266 86Q274 81 278 90L322 128Q328 138 318 138H300L268 106L228 138Z"/><path d="M128 112Q170 102 216 116L222 138H130Z"/><path d="M142 120L110 82Q102 72 94 80L90 102L98 105L102 88L132 125Z"/><circle cx="112" cy="106" r="14"/><path d="M116 89A17 17 0 0 0 100 119" fill="none" stroke-width="3"/><ellipse cx="108" cy="108" rx="5" ry="7"/><path d="M116 100q2-2 4 0M118 108q4 3 7-2" fill="none"/><path d="M146 114L178 116Q187 118 185 110L178 80L170 81L175 108L148 124Z"/><rect x="160" y="50" width="15" height="26" rx="3" transform="rotate(-30 167 63)"/><circle cx="174" cy="80" r="5"/></g><path d="M62 62V46l9-3v16M196 40V26l8-2v13"/><circle cx="59" cy="62" r="3"/><circle cx="68" cy="59" r="3"/><circle cx="193" cy="40" r="3"/><circle cx="201" cy="37" r="3"/></svg><svg hidden><defs><path id="ch-torso" d="M120 122L208 128"/><path id="ch-leg1" d="M205 128L262 96L318 128"/><path id="ch-leg2" d="M205 132L352 133"/><path id="ch-arm1" d="M122 116L92 72L84 98"/><path id="ch-arm2" d="M130 120L162 102L142 70"/></defs><path d="M30 190V70q0-10 10-10h8q10 0 10 10v70"/><path d="M58 140h314q8 0 8 8v22H58M30 170h28M64 170v20M372 170v20"/><path d="M64 140q-4-24 18-26h42q14 2 10 26"/><g><use href="#ch-leg1" stroke-width="13"/><use href="#ch-leg2" stroke-width="13"/><use href="#ch-torso" stroke-width="27"/><use href="#ch-arm1" stroke-width="10"/><use href="#ch-arm2" stroke-width="10"/></g><g stroke="var(--color-paper)"><use href="#ch-leg1" stroke-width="10"/><use href="#ch-leg2" stroke-width="10"/><use href="#ch-torso" stroke-width="24"/><use href="#ch-arm1" stroke-width="7"/><use href="#ch-arm2" stroke-width="7"/></g><circle cx="100" cy="100" r="15" fill="var(--color-paper)"/><path d="M105 95q2-2 4 0M104 106q5 4 9-2"/><path d="M97 94C96 80 79 81 84 98" stroke-width="3"/><ellipse cx="96" cy="102" rx="5" ry="7" fill="var(--color-paper)"/><rect x="127" y="50" width="28" height="16" rx="3" fill="var(--color-paper)" transform="rotate(-25 141 58)"/><path d="M62 62V46l9-3v16M178 40V26l8-2v13"/><circle cx="59" cy="62" r="3"/><circle cx="68" cy="59" r="3"/><circle cx="175" cy="40" r="3"/><circle cx="183" cy="37" r="3"/></svg><p class="head__q">단어장? 일기장? 사지마!</p><h3><span class="nb">거인영어 전용 학습App</span></h3><p class="lead">현업의 모든 경력과 노하우의 집약체.<br>모든 과제와 학습은 이 곳에서!<br><strong class="app__punch">우린 이제 누워서 공부한다!</strong></p>
+</div>
+<figure class="app__film">
+<video id="app-film" muted loop playsinline controls preload="metadata" poster="media/app-film-45.jpg" width="1280" height="720" aria-label="거인영어 학습 App을 실제로 쓰는 45초 영상. 화면 왼쪽에는 여러 앱이 작은 칸 넷에서 동시에 돌아가고, 오른쪽 큰 칸에는 단어장 플래시카드와 작문·4지선다 테스트, 매일 3줄 일기 쓰기와 빈칸 풀이, 나혼자 과제검사, 과제 Reading Helper의 Chunking과 녹음, Shadowing Helper의 스크립트와 딕테이션, 고난도 구어체 단어장이 차례로 나옵니다. 소리는 없습니다.">
+<source src="media/app-film-45.mp4" type="video/mp4">
+<source src="media/app-film-45.webm" type="video/webm">
+</video>
+<div class="app__film-bar">
+<button class="rv__btn app__film-btn" type="button" data-film-btn aria-label="영상 멈춤"><svg class="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg><svg class="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></button>
+<figcaption>외주없이 직접 고민하며 개발했습니다. 실제 App화면을 그대로 담았습니다.</figcaption>
+</div>
+</figure>
+</div>
+</div></section>
+
+<section class="sec bg bg--seattle" id="classes"><div class="container">
+<div class="head"><h2><span lang="en">Ready to sign up?</span> 등록안내</h2></div>
+<table class="cmp">
+<caption class="visually-hidden">그룹수강과 자율수강 비교</caption>
+<thead><tr><td></td><th scope="col" class="cmp__group">그룹수강<svg viewBox="0 0 52 26" aria-hidden="true" fill="currentColor" style="display:inline-block;width:2.6em;height:1.3em;margin-left:var(--space-sm);vertical-align:-0.2em;overflow:visible"><circle cx="7" cy="6" r="4.2"/><path d="M1 26v-8a6 6 0 0 1 12 0v8z"/><g fill="var(--color-ink-2)"><circle cx="24" cy="15" r="3.2"/><path d="M20 26v-2a4 4 0 0 1 8 0v2z"/><circle cx="32.5" cy="15" r="3.2"/><path d="M28.5 26v-2a4 4 0 0 1 8 0v2z"/><circle cx="41" cy="15" r="3.2"/><path d="M37 26v-2a4 4 0 0 1 8 0v2z"/><circle cx="49.5" cy="15" r="3.2"/><path d="M45.5 26v-2a4 4 0 0 1 8 0v2z"/></g></svg></th><th scope="col">자율수강<svg viewBox="0 0 38 26" aria-hidden="true" fill="currentColor" style="display:inline-block;width:1.9em;height:1.3em;margin-left:var(--space-sm);vertical-align:-0.2em;overflow:visible"><circle cx="7" cy="6" r="4.2"/><path d="M1 26v-8a6 6 0 0 1 12 0v8z"/><g fill="var(--color-ink-2)"><circle cx="24" cy="15" r="3.2"/><path d="M20 26v-2a4 4 0 0 1 8 0v2z"/></g><g fill="none" stroke="var(--color-ink-2)" stroke-width="1" stroke-dasharray="1.6 1.6"><circle cx="33" cy="15" r="2.9"/><path d="M29.3 25.5v-1.5a3.7 3.7 0 0 1 7.4 0v1.5z"/></g></svg></th></tr></thead>
+<tbody>
+<tr><th scope="row">출석</th><td><div class="cmp__tip">고정된 요일과 시간<button class="tip__q" type="button" aria-expanded="false" aria-label="운영일정 예시 보기">?</button><div class="tip__body cal"><p class="cal__h">운영일정 예시</p><div class="cal__grid" role="img" aria-label="운영일정 예시 달력. 한 달 가운데 3일, 8일, 9일, 12일, 16일, 17일, 20일, 21일, 22일, 25일, 30일, 31일에 빨간 X 표시가 있어 수업이 없습니다."><b>일</b><b>월</b><b>화</b><b>수</b><b>목</b><b>금</b><b>토</b><span></span><span></span><span>1</span><span>2</span><span class="cal__x">3</span><span>4</span><span>5</span><span>6</span><span>7</span><span class="cal__x">8</span><span class="cal__x">9</span><span>10</span><span>11</span><span class="cal__x">12</span><span>13</span><span>14</span><span>15</span><span class="cal__x">16</span><span class="cal__x">17</span><span>18</span><span>19</span><span class="cal__x">20</span><span class="cal__x">21</span><span class="cal__x">22</span><span>23</span><span>24</span><span class="cal__x">25</span><span>26</span><span>27</span><span>28</span><span>29</span><span class="cal__x">30</span><span class="cal__x">31</span></div><p class="cal__note">주2회 월8회 풀 출석은 추천하지 않고,<br>수업 강도 관리를 위해 운영하지 않습니다.</p></div></div><p class="cmp__sub">과제의 템포 관리를 위해 월 5회 출석</p></td><td><div class="cmp__tip">원하는 시간과 빈도<button class="tip__q" type="button" aria-expanded="false" aria-label="수강신청 예시 보기">?</button><div class="tip__body bk"><div class="bk__demo" role="img" aria-label="14:30과 16:30 가운데 16:30을 고르고 신청 버튼을 누르면 노란불이 깜빡인 뒤 확인 체크가 뜨는 모습입니다."><span class="bk__t">14:30</span><span class="bk__t bk__t--pick">16:30</span><span class="bk__go">신청<i class="bk__ok" aria-hidden="true"></i></span><span class="bk__cur"></span></div></div></div><p class="cmp__sub">별도의 수강신청 시스템으로 편리한 예약</p></td></tr>
+<tr><th scope="row">인원</th><td>4<span class="tl">~</span>6인</td><td>1:1<p class="cmp__sub">또는 원하시면 친구/지인/연인/가족과 2:1</p></td></tr>
+<tr><th scope="row">수업</th><td>90분</td><td>90분</td></tr>
+</tbody>
+</table>
+<p class="note">실시간 모집일정 및 현황은 상담 시 안내드립니다.</p>
+<div class="price" id="pricing">
+<div class="price__main">
+<h3>수강료</h3>
+<p class="figure figure--lead">월 286,250원부터<span class="tl">~</span></p>
+<p class="price__note">멤버십 플랜과 수강방식에 따라 변동<br>자율수강 멤버십 플랜 별도운영</p>
+</div>
+<figure class="hero__quote" style="grid-column:1 / -1"><blockquote lang="en">“An investment in knowledge pays the best interest.”</blockquote><p class="hero__quote-ko" lang="ko">“지식에 대한 투자가 가장 높은 이자를 낳는다.”</p><figcaption lang="en">Benjamin Franklin <span lang="ko">(벤저민 프랭클린)</span></figcaption></figure>
+</div>
+</div></section>
+
+<section class="sec bg bg--boston" id="about"><div class="container">
+<div class="about about--neon" style="padding-top:var(--space-xl)">
+<div class="about__body">
+<h3 style="display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2xs) var(--space-md);max-width:none">대표 이형근 <a href="https://www.instagram.com/thegiant_abc/" target="_blank" rel="noopener" aria-label="인스타그램 thegiant_abc" style="display:inline-flex;align-items:center;gap:var(--space-xs);min-height:44px;color:var(--color-ink-2);font:500 var(--text-md)/1 var(--font-body);letter-spacing:0;text-decoration:none"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg><span lang="en">thegiant_abc</span></a></h3>
+<ul class="facts">
+<li>고려대학교(안암) 졸업</li>
+<li>용산 미8군 <span lang="en">KATUSA</span> 병장 만기전역</li>
+<li>G20 정상회의 통역 자원봉사</li>
+<li>신세계 이마트 수입채소 Buyer등 역임</li>
+<li>현대자동차 임직원 자녀 영어교육</li>
+<li>풍부한 원어민 경험</li>
+<li>성인영어교육 현업 10년+차<button class="tip__q" type="button" aria-expanded="false" aria-label="기준 설명 보기">?</button><span class="tip__body" role="note">비공식 수업 총집계 기준</span></li>
+<li>클래스톡 '딱 좋은 영어' 저자<button class="tip__q" type="button" aria-expanded="false" aria-label="판매 상태 보기">?</button><span class="tip__body" role="note">현재는 판매종료</span></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section class="sec sec--band bg bg--vegas" id="consult"><div class="container consult">
+<div class="consult__head">
+<h2>24시간 언제든 문의주세요</h2>
+<ol class="steps">
+<li>상담지 작성 및 오픈채팅 전송<span class="steps__go" aria-hidden="true"><svg class="steps__go-down" viewBox="0 0 100 200" preserveAspectRatio="none"><path d="M3 4C70 4 90 70 90 196"/></svg><svg class="steps__go-side" viewBox="0 0 150 40" preserveAspectRatio="none"><path d="M3 26C50 4 100 22 146 22"/></svg></span></li>
+<li>방문일정 약속</li>
+<li>방문상담 진행, 심층 레벨테스트 및 시강</li>
+</ol>
+</div>
+<form class="cform" id="cform" novalidate>
+
+<p class="cform__count" id="cform-count" aria-live="polite"></p>
+<div class="step" data-step="name">
+<label for="f-name">성함을 알려 주세요</label>
+<input class="field" id="f-name" name="name" type="text" autocomplete="name" placeholder="작성예시: 홍길동" required>
+<div class="step__nav step__nav--js"><button class="btn btn--primary" type="button" data-next lang="en">Next →</button></div>
+</div>
+<div class="step" data-step="phone">
+<label for="f-phone">연락받으실 번호를 적어 주세요</label>
+<input class="field" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="작성예시: 010-1234-5678" required>
+<div class="step__nav step__nav--js"><button class="btn btn--secondary" type="button" data-prev lang="en">← Previous</button><button class="btn btn--primary" type="button" data-next lang="en">Next →</button></div>
+</div>
+<fieldset class="step" data-step="level">
+<legend>현재 레벨을 간략히 체크</legend>
+<p class="step__hint">조금씩 어려워집니다. <span lang="en">Let's get it!</span></p>
+<div class="lv"><label for="lv1"><span class="lv__no">1단계</span>지금 바로 떠오르는 아무 영어단어나 최대 10개 써보세요.</label><textarea class="field" id="lv1" name="lv1" placeholder="작성예시: apple, school, happy"></textarea></div>
+<div class="lv"><label for="lv2"><span class="lv__no">2단계</span>I am, You are, He is 정도의 문장을 아무거나 2개 써 보세요.</label><textarea class="field" id="lv2" name="lv2" placeholder="작성예시: I am a student. She is kind."></textarea></div>
+<div class="lv"><label for="lv3"><span class="lv__no">3단계</span>그는 프랑스어를 좋아합니다. 당신은 어떤 외국어를 좋아하나요?</label><textarea class="field" id="lv3" name="lv3" placeholder="위 문장을 영어로 옮겨 적어 주세요"></textarea></div>
+<div class="lv"><label for="lv4"><span class="lv__no">4단계</span>나는 강아지가 있는 영어교실을 알아요. 우리 선생님은 강아지들이랑 산책하느라 바빠요.</label><textarea class="field" id="lv4" name="lv4" placeholder="위 문장을 영어로 옮겨 적어 주세요"></textarea></div>
+<div class="lv"><label for="lv5"><span class="lv__no">5단계</span>나는 행복하게 살기 위해 영어를 공부하지만, 너무 나 자신을 몰아붙이면서 공부하고 싶지는 않아.</label><textarea class="field" id="lv5" name="lv5" placeholder="위 문장을 영어로 옮겨 적어 주세요"></textarea></div>
+<div class="lv"><label for="lv6"><span class="lv__no">6단계</span>요즘 시대에 반려동물은 가족이라고 여겨져야 한다고 믿고, 동물권을 지키는 것이 논쟁의 여지없이 중요해.</label><textarea class="field" id="lv6" name="lv6" placeholder="위 문장을 영어로 옮겨 적어 주세요"></textarea></div>
+<div class="lv"><label for="lv7"><span class="lv__no">7단계, 관용어를 사용해서</span>이번 마케팅 전략 PT에서 최선을 다하려고 했는데, 이것저것 일이 많다 보니 시간을 내지 못해서 그냥 되는 대로 대충 했어.</label><textarea class="field" id="lv7" name="lv7" placeholder="위 문장을 영어로 옮겨 적어 주세요"></textarea></div>
+<div class="lv"><label for="lv8"><span class="lv__no">8단계, 관용어를 사용해서</span>시기적절한 영어학습은 한국 사회에서의 생존을 위해 필수적이야. 한국에서 사는 데 영어가 필요하다는 것이 불편한 진실인 것을 알지만, 비혼주의의 확산 아래 개인의 경쟁력을 개발하는 게 중요하다고 봐.</label><textarea class="field" id="lv8" name="lv8" placeholder="위 문장을 영어로 옮겨 적어 주세요"></textarea></div>
+<p class="step__hint">어려우시면 ‘STOP’을 클릭해 주세요.</p>
+<div class="step__nav step__nav--js"><button class="btn btn--secondary" type="button" data-prev lang="en">← Previous</button><button class="btn btn--primary" type="button" data-more lang="en">Next →</button><button class="btn btn--secondary" type="button" data-stop lang="en">STOP</button></div>
+</fieldset>
+<fieldset class="step" data-step="score">
+<legend>보유한 영어 성적이 있나요</legend>
+<div class="chips">
+<input type="radio" name="test" id="t0" value="없음" checked><label for="t0">없음</label>
+<input type="radio" name="test" id="t1" value="TOEIC"><label for="t1">TOEIC</label>
+<input type="radio" name="test" id="t2" value="TOEFL"><label for="t2">TOEFL</label>
+<input type="radio" name="test" id="t3" value="OPIc"><label for="t3">OPIc</label>
+<input type="radio" name="test" id="t4" value="기타"><label for="t4">기타</label>
+</div>
+<label class="visually-hidden" for="f-score">점수 또는 등급</label>
+<input class="field" id="f-score" name="score" type="text" placeholder="작성예시: 800점, IM2">
+<div class="step__nav step__nav--js"><button class="btn btn--secondary" type="button" data-prev lang="en">← Previous</button><button class="btn btn--primary" type="button" data-next lang="en">Next →</button></div>
+</fieldset>
+<fieldset class="step" data-step="why">
+<legend>영어를 공부하려는 이유</legend>
+<p class="step__hint">자세히 적어 주실수록 수업 추천이 정확해집니다.</p>
+<div class="chips">
+<input type="checkbox" name="why" id="w1" value="여행"><label for="w1">여행</label>
+<input type="checkbox" name="why" id="w2" value="직장 업무"><label for="w2">직장 업무</label>
+<input type="checkbox" name="why" id="w3" value="이직, 승진"><label for="w3">이직, 승진</label>
+<input type="checkbox" name="why" id="w4" value="교양"><label for="w4">교양</label>
+<input type="checkbox" name="why" id="w5" value="가족과의 소통"><label for="w5">가족과의 소통</label>
+</div>
+<label class="visually-hidden" for="f-why">더 적고 싶은 이야기</label>
+<textarea class="field" id="f-why" name="whytext" placeholder="작성예시: 내년 해외 출장을 앞두고 회의 영어가 필요합니다."></textarea>
+<div class="check"><input type="checkbox" id="f-dog" name="dog" required><label for="f-dog">교실에 반려견이 있는 것을 확인했습니다.</label></div>
+<div class="step__nav"><button class="btn btn--secondary step__nav--js" type="button" data-prev lang="en">← Previous</button><button class="btn btn--primary" type="submit">상담지 보내기</button></div>
+</fieldset>
+<p class="cform__help" id="cform-help" aria-live="polite"></p>
+<div class="done" id="cform-done" hidden>
+<p id="cform-status" role="status"></p>
+<div class="step__nav">
+<a class="btn btn--primary" href="https://open.kakao.com/o/s395ntle" target="_blank" rel="noopener">오픈채팅 열기</a>
+<button class="btn btn--secondary" type="button" id="cform-copy">다시 복사</button>
+</div>
+<label class="visually-hidden" for="cform-text">작성한 상담지</label>
+<textarea class="done__text" id="cform-text" readonly></textarea>
+</div>
+<noscript><p class="cform__privacy">이 브라우저에서는 상담지를 복사할 수 없습니다. 오픈채팅에서 직접 문의해 주세요.</p></noscript>
+<p class="direct"><a href="https://open.kakao.com/o/s395ntle" target="_blank" rel="noopener">상담지 없이 바로 문의</a></p>
+</form>
+<script>
+// the consultation sheet: the card being left slides out to the left and the next one comes in from the right (the other way round when going back)
+(() => {
+  const form = document.getElementById('cform');
+  if (!form || !form.animate || !('MutationObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const opt = { duration: 420, easing: 'cubic-bezier(0.65, 0, 0.35, 1)' };
+  new MutationObserver((list) => {
+    const outs = new Set(), ins = new Set();
+    list.forEach((m) => {
+      const el = m.target;
+      if (!el.matches || !el.matches('.step, .lv') || el.hasAttribute('data-ghost')) return;
+      if (el.hidden && m.oldValue === null) outs.add(el);
+      else if (!el.hidden && m.oldValue !== null) ins.add(el);
+    });
+    ins.forEach((inn) => {
+      const from = [...outs].filter((o) => o.parentElement === inn.parentElement && o !== inn);
+      if (from.length !== 1 || inn.hidden) return;
+      const out = from[0], w = form.offsetWidth;
+      const dir = (out.compareDocumentPosition(inn) & Node.DOCUMENT_POSITION_FOLLOWING) ? 1 : -1;
+      const ghost = out.cloneNode(true);
+      const src = out.querySelectorAll('textarea'), dst = ghost.querySelectorAll('textarea');
+      src.forEach((t, i) => { if (dst[i]) dst[i].value = t.value; });
+      ghost.removeAttribute('hidden');
+      ghost.setAttribute('data-ghost', '');
+      ghost.setAttribute('aria-hidden', 'true');
+      ghost.inert = true;
+      ghost.querySelectorAll('[id], [name], [for], [required]').forEach((n) => { n.removeAttribute('id'); n.removeAttribute('name'); n.removeAttribute('for'); n.removeAttribute('required'); });
+      ghost.style.cssText = 'position:absolute;margin:0;pointer-events:none;top:' + inn.offsetTop + 'px;left:' + inn.offsetLeft + 'px;width:' + inn.offsetWidth + 'px';
+      inn.parentElement.appendChild(ghost);
+      const gone = ghost.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(' + (-dir * w) + 'px)' }], Object.assign({ fill: 'forwards' }, opt));
+      gone.onfinish = gone.oncancel = () => ghost.remove();
+      inn.animate([{ transform: 'translateX(' + (dir * w) + 'px)' }, { transform: 'translateX(0)' }], opt);
+    });
+  }).observe(form, { attributes: true, attributeFilter: ['hidden'], attributeOldValue: true, subtree: true });
+})();
+</script>
+</div></section>
+
+<section class="sec bg bg--manhattan" id="contact"><div class="container visit">
+<div class="visit__head">
+<div><p class="head__q"><span lang="en">We're waiting for you!</span></p><h2>5호선 강동역 도보 5분</h2><p class="note" style="margin-top:var(--space-sm)">주차 공간이 협소하여 차량 이용 시 미리 말씀주세요</p></div>
+<div class="actions"><a class="btn btn--secondary" href="https://map.naver.com/p/entry/place/1650831309" target="_blank" rel="noopener">네이버 지도에서 위치 보기</a><a class="btn btn--secondary" href="https://map.kakao.com/link/search/거인영어" target="_blank" rel="noopener">카카오 지도에서 위치 보기</a></div>
+</div>
+</div></section>
+</main>
+
+<script>
+// the app mosaic lights one box at a time by itself, and rests while the pointer is over it
+(() => {
+  const apps = document.getElementById('apps');
+  if (!apps || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const items = [...apps.querySelectorAll('.apps > li')];
+  if (items.length < 2) return;
+  let shown = !('IntersectionObserver' in window), last = -1;
+  if ('IntersectionObserver' in window) new IntersectionObserver((es) => es.forEach((e) => { shown = e.isIntersecting; })).observe(apps);
+  setInterval(() => {
+    items.forEach((li) => li.classList.remove('is-lit'));
+    if (!shown || document.hidden || apps.classList.contains('is-live')) return;
+    let i;
+    do { i = Math.floor(Math.random() * items.length); } while (i === last);
+    last = i;
+    items[i].classList.add('is-lit');
+  }, 1100);
+})();
+</script>
+
+<script>
+// the app line: it drifts slowly by itself, follows the mouse across its width, and is swiped by hand on a phone
+(() => {
+  const row = document.querySelector('#apps .appreel__row');
+  if (!row) return;
+  let pos = 0, target = null, px = 0, py = 0, dir = 1, raf = 0, on = null;
+  let drift = !matchMedia('(prefers-reduced-motion: reduce)').matches, seen = !('IntersectionObserver' in window);
+  const max = () => Math.max(0, row.scrollWidth - row.clientWidth);
+  const mark = (li) => { if (li === on) return; if (on) on.classList.remove('is-on'); on = li; if (on) on.classList.add('is-on'); };
+  const step = () => {
+    raf = 0;
+    if (target !== null) {
+      pos += (target - pos) * 0.14; row.scrollLeft = pos;
+      const el = document.elementFromPoint(px, py);
+      mark(el && row.contains(el) ? el.closest('li') : null);
+    } else if (drift && seen && !document.hidden) {
+      pos += dir * 0.35;
+      if (pos >= max()) { pos = max(); dir = -1; }
+      if (pos <= 0) { pos = 0; dir = 1; }
+      row.scrollLeft = pos;
+    } else return;
+    raf = requestAnimationFrame(step);
+  };
+  const go = () => { if (!raf) raf = requestAnimationFrame(step); };
+  row.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    const r = row.getBoundingClientRect();
+    px = e.clientX; py = e.clientY;
+    if (target === null) pos = row.scrollLeft;
+    target = Math.max(0, Math.min(1, ((px - r.left) / r.width - 0.12) / 0.76)) * max();
+    go();
+  });
+  row.addEventListener('pointerleave', () => { target = null; mark(null); pos = row.scrollLeft; go(); });
+  ['touchstart', 'wheel', 'keydown'].forEach((n) => row.addEventListener(n, () => { drift = false; }, { passive: true }));
+  document.addEventListener('visibilitychange', go);
+  if ('IntersectionObserver' in window) new IntersectionObserver((es) => es.forEach((e) => { seen = e.isIntersecting; if (seen) go(); })).observe(row);
+  else go();
+})();
+</script>
+
+<footer class="foot"><div class="container">
+<p class="foot__statement" style="max-width:none;font:var(--latin-head-weight) var(--text-title)/1.3 var(--font-display);letter-spacing:0;word-break:normal;text-wrap:balance"><span lang="en" style="display:block">“It does not matter how slowly you go as long as you do not stop.”</span><span class="hero__quote-ko" style="display:inline-block;margin-top:var(--space-xs);margin-right:var(--space-sm)">“멈추지만 않는다면, 얼마나 천천히 가는지는 중요하지 않다.”</span><span class="hero__quote-ko" style="display:inline-block;font-size:var(--text-xs);white-space:nowrap">Confucius (공자)</span></p>
+<div class="foot__links">
+<a href="https://open.kakao.com/o/s395ntle" target="_blank" rel="noopener">카카오톡 오픈채팅</a>
+<a href="https://blog.naver.com/calmvoice37" target="_blank" rel="noopener">네이버 블로그</a>
+<a href="https://www.instagram.com/thegiant_abc/" target="_blank" rel="noopener">인스타그램</a>
+</div>
+<p class="legal">거인영어 theGiantabc. 대표 이형근. 사업자등록번호 <span class="nb">217-34-00694</span>.</p>
+<p class="legal">거인영어는 성인 대상 소규모 영어회화 레슨을 제공하는 일반과세 사업자이며, 교육청 등록 또는 신고 대상 시설이 아닙니다.</p>
+<p class="legal">사진: Andreas Niendorf, Max Bender, Keith Wong, Henning Witzel, Andrea Leopardi, Artem Sapegin, Yves Scheuber, Andre Benz (Unsplash).</p>
+</div></footer>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const CHAT = 'https://open.kakao.com/o/s395ntle';
+
+  // the timetable: its key doubles as a filter
+  const tt = $('#timetable');
+  if (tt) {
+    const keys = $$('.key', tt);
+    keys.forEach((k) => k.addEventListener('click', () => {
+      const on = k.getAttribute('aria-pressed') !== 'true';
+      keys.forEach((o) => o.setAttribute('aria-pressed', String(o === k && on)));
+      if (on) tt.dataset.only = k.dataset.key; else delete tt.dataset.only;
+    }));
+  }
+
+  // the one explanation mark: tap to keep it open, tap elsewhere to close
+  $$('.tip__q').forEach((q) => {
+    q.addEventListener('click', (e) => { e.stopPropagation(); q.setAttribute('aria-expanded', String(q.getAttribute('aria-expanded') !== 'true')); });
+    q.addEventListener('keydown', (e) => { if (e.key === 'Escape') q.setAttribute('aria-expanded', 'false'); });
+    document.addEventListener('click', () => q.setAttribute('aria-expanded', 'false'));
+  });
+
+  // Chunking before and after
+  $$('[data-switch]').forEach((sw) => {
+    const tabs = $$('[role="tab"]', sw);
+    const panels = tabs.map((t) => document.getElementById(t.getAttribute('aria-controls')));
+    let strike = 0;
+    // leaving the unmarked panel: its opening sentence is struck out in red first, and then the panels change
+    const pick = (i, focus) => {
+      clearTimeout(strike);
+      const from = panels.find((p) => !p.classList.contains('is-off'));
+      const label = from && from !== panels[i] && from.querySelector('.spec__line--plain') && from.querySelector('.spec__label');
+      panels.forEach((p) => { const l = p.querySelector('.spec__label'); if (l) l.classList.remove('is-struck'); });
+      if (!sw._ready || still || !label) return swap(i, focus);
+      tabs.forEach((t, k) => { const on = k === i; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
+      if (focus) tabs[i].focus();
+      void label.offsetWidth; label.classList.add('is-struck');
+      strike = setTimeout(() => swap(i, false), 800);
+    };
+    const swap = (i, focus) => {
+      tabs.forEach((t, k) => { const on = k === i; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; panels[k].classList.toggle('is-off', !on); });
+      if (focus) tabs[i].focus();
+      // the marked sentence is put on word by word each time its tab is chosen
+      const line = sw._ready && !still && panels[i].querySelector('.spec__line:not(.spec__line--plain)');
+      if (line) { [...line.children].forEach((w, k) => w.style.setProperty('--i', k)); line.classList.remove('is-play'); void line.offsetWidth; line.classList.add('is-play'); }
+      sw._ready = true;
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => pick(i));
+      t.addEventListener('keydown', (e) => {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        e.preventDefault();
+        pick((i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length, true);
+      });
+    });
+    pick(Math.max(0, tabs.findIndex((t) => t.getAttribute('aria-selected') === 'true')));
+  });
+
+  // the menu fills with yellow like karaoke lyrics as the page scrolls, and empties on the way back
+  {
+    const root = document.documentElement;
+    const fills = [[$('.nav .brand'), null]].concat($$('.nav__links a').map((a) => [a, document.getElementById(a.getAttribute('href').slice(1))])).filter((f) => f[0]);
+    let tick = 0;
+    const paint = () => {
+      tick = 0;
+      const y = window.scrollY, full = root.scrollHeight, max = full - window.innerHeight;
+      const ref = y + (max > 0 ? Math.min(1, y / max) : 1) * window.innerHeight;
+      const tops = fills.map((f) => (f[1] ? f[1].getBoundingClientRect().top + y : 0));
+      fills.forEach((f, i) => {
+        const s = tops[i], e = i + 1 < tops.length ? tops[i + 1] : full;
+        const p = e > s ? Math.max(0, Math.min(1, (ref - s) / (e - s))) : (ref >= s ? 1 : 0);
+        f[0].style.setProperty('--fill', (p * 100).toFixed(1) + '%');
+      });
+    };
+    const ask = () => { if (!tick) tick = requestAnimationFrame(paint); };
+    window.addEventListener('scroll', ask, { passive: true });
+    window.addEventListener('resize', ask);
+    paint();
+  }
+
+  // the nav follows the section in view
+  if ('IntersectionObserver' in window) {
+    const strip = $('.nav__links');
+    const links = $$('a', strip);
+    const byId = new Map(links.map((a) => [a.getAttribute('href').slice(1), a]));
+    const spy = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      const a = byId.get(e.target.id);
+      links.forEach((l) => l.removeAttribute('aria-current'));
+      if (!a) return;
+      a.setAttribute('aria-current', 'true');
+      // the strip always stops with a whole menu item at its left edge, so no item is left half cut
+      const x0 = links[0].offsetLeft, max = strip.scrollWidth - strip.clientWidth, mid = a.offsetLeft - x0 - (strip.clientWidth - a.offsetWidth) / 2;
+      let left = 0;
+      links.forEach((l) => { const x = l.offsetLeft - x0; if (x <= mid + 1 && x <= max) left = x; });
+      if (a.offsetLeft - x0 + a.offsetWidth > left + strip.clientWidth) left = max;
+      strip.scrollTo({ left, behavior: still ? 'auto' : 'smooth' });
+    }), { rootMargin: '-45% 0px -50% 0px' });
+    $$('main > section[id]').forEach((s) => spy.observe(s));
+  }
+
+  // cards in one long row (reviews, and the months of Course 2): the card in the middle is the one being read, and the row moves one card at a time
+  $$('[data-rv]').forEach((view) => {
+    let cards = $$('.rv__card', view);
+    const box = view.closest('.rv') || view.parentElement;
+    const own = cards.length;
+    if (own < 5) return;
+    // a short set is repeated (the copies are hidden from screen readers) so the row still runs from edge to edge
+    while (cards.length < 12) {
+      cards.slice(0, own).forEach((c) => { const twin = c.cloneNode(true); twin.setAttribute('aria-hidden', 'true'); c.parentElement.appendChild(twin); });
+      cards = $$('.rv__card', view);
+    }
+    const n = cards.length;
+    // a row of months opens on this month, or on the latest one it has
+    let first = 0;
+    if (view.hasAttribute('data-rv-now')) {
+      const t = new Date(), ym = t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0');
+      first = cards.slice(0, own).findIndex((c) => c.dataset.ym === ym);
+      if (first < 0) first = own - 1;
+    }
+    const reach = Math.min(4, Math.ceil(n / 2) - 2);
+    let at = first;
+    const place = (by) => cards.forEach((c, i) => {
+      let d = (((i - at) % n) + n) % n;
+      if (d > n / 2) d -= n;
+      // a card that goes round from one end of the row to the other does so out of sight, in one jump
+      const round = by && Math.abs(d - Number(c.style.getPropertyValue('--d'))) > Math.abs(by);
+      if (round) c.style.transition = 'none';
+      c.style.setProperty('--d', d);
+      c.dataset.at = d === 0 ? 'front' : Math.abs(d) <= reach ? 'side' : 'back';
+      if (round) { void c.offsetWidth; c.style.transition = ''; }
+    });
+    const turn = (by) => { at = (((at + by) % n) + n) % n; place(by); };
+    place(0);
+    view.classList.add('is-row');
+    let shown = !('IntersectionObserver' in window), held = false, wait = 0;
+    const rest = () => { wait = Date.now() + 4000; };
+    if (!still) setInterval(() => { if (shown && !held && !document.hidden && Date.now() > wait) turn(1); }, 2000);
+    $$('[data-rv-prev], [data-rv-next]', box).forEach((b) => b.addEventListener('click', () => { rest(); turn(b.hasAttribute('data-rv-next') ? 1 : -1); }));
+    let x0 = null, swiped = false;
+    cards.forEach((c) => c.addEventListener('click', () => {
+      const d = Number(c.style.getPropertyValue('--d'));
+      if (!swiped && d !== 0 && c.dataset.at === 'side') { rest(); turn(d); }
+    }));
+    view.addEventListener('keydown', (e) => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      e.preventDefault(); rest(); turn(e.key === 'ArrowRight' ? 1 : -1);
+    });
+    view.addEventListener('pointerdown', (e) => { x0 = e.clientX; rest(); }, { passive: true });
+    view.addEventListener('pointerup', (e) => {
+      if (x0 === null) return;
+      const dx = e.clientX - x0; x0 = null;
+      if (Math.abs(dx) <= 36) return;
+      swiped = true; setTimeout(() => { swiped = false; }, 0);   // the click that follows a drag is not a pick
+      turn(dx < 0 ? 1 : -1);
+    }, { passive: true });
+    view.addEventListener('pointercancel', () => { x0 = null; }, { passive: true });
+    // the row waits only while the mouse is being moved over the middle card, or while the keyboard is on the row
+    view.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse') held = !!e.target.closest('.rv__card[data-at="front"]'); }, { passive: true });
+    view.addEventListener('pointerleave', () => { held = false; }, { passive: true });
+    view.addEventListener('focus', () => { if (view.matches(':focus-visible')) held = true; });
+    view.addEventListener('blur', () => { held = false; });
+    if ('IntersectionObserver' in window) new IntersectionObserver((es) => es.forEach((e) => { shown = e.isIntersecting; }), { threshold: 0.4 }).observe(view);
+  });
+
+  // the grid of apps works like a magnifying glass: the tile under the pointer grows most, its neighbours a little
+  {
+    const apps = $('#apps');
+    if (apps) {
+      const items = $$('.apps > li', apps);
+      const clear = () => { apps.classList.remove('is-live'); items.forEach((li) => { li.style.setProperty('--k', 0); li.style.zIndex = ''; li.classList.remove('is-on'); }); };
+      const lens = (e) => {
+        apps.classList.add('is-live');
+        let best = null, bk = 0;
+        items.forEach((li) => {
+          const r = li.getBoundingClientRect();
+          const d = Math.hypot(e.clientX - (r.left + r.width / 2), e.clientY - (r.top + r.height / 2));
+          const t = Math.max(0, 1 - d / (li.offsetWidth * 1.7)), k = t * t;
+          li.style.setProperty('--k', k.toFixed(3));
+          li.style.zIndex = Math.round(k * 10);
+          if (k > bk) { bk = k; best = li; }
+        });
+        items.forEach((li) => li.classList.toggle('is-on', li === best));
+      };
+      apps.addEventListener('pointermove', lens, { passive: true });
+      apps.addEventListener('pointerdown', lens, { passive: true });
+      apps.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') clear(); }, { passive: true });
+    }
+  }
+
+  // the mountain answers the pointer: its height picks an altitude band, and a contour line follows it
+  $$('.mtn').forEach((m) => {
+    const lis = $$('.stages > li', m), zones = $$('.mtn__zone', m), line = $('.mtn__cursor', m);
+    // the climber keeps to the trail: the pointer's height is where on it they are headed
+    const trail = $('.mtn__trail', m), hiker = $('.mtn__hiker', m), art = $('.mtn__art', m);
+    const can = !!(trail && hiker && art && trail.getTotalLength);
+    const len = can ? trail.getTotalLength() : 0;
+    let cur = 0, goal = 0, raf = 0, lastX = 0;
+    const put = () => {
+      const p = trail.getPointAtLength(cur), a = art.getBoundingClientRect(), r = m.getBoundingClientRect();
+      if (!r.width) return;
+      hiker.style.left = ((a.left - r.left + p.x / 1000 * a.width) / r.width * 100).toFixed(2) + '%';
+      hiker.style.top = (p.y / 10).toFixed(2) + '%';
+      hiker.classList.toggle('is-high', p.y < 250);
+      if (Math.abs(p.x - lastX) > 0.5) hiker.style.setProperty('--face', p.x < lastX ? -1 : 1);
+      lastX = p.x;
+    };
+    const step = () => {
+      const d = goal - cur;
+      if (still || Math.abs(d) < 2) { cur = goal; put(); raf = 0; hiker.classList.remove('is-walking'); return; }
+      cur += Math.sign(d) * Math.max(3, Math.abs(d) * 0.06); put(); raf = requestAnimationFrame(step);
+    };
+    const climb = (t) => {
+      if (!can) return;
+      const y = t * 1000; let lo = 0, hi = len;
+      for (let k = 0; k < 16; k++) { const mid = (lo + hi) / 2; if (trail.getPointAtLength(mid).y > y) lo = mid; else hi = mid; }
+      goal = lo; hiker.classList.add('is-walking');
+      if (!raf) raf = requestAnimationFrame(step);
+    };
+    climb(1);
+    const n = lis.length;
+    if (!n) return;
+    let on = -1, walk = 0;
+    const pick = (i) => {
+      if (i === on) return;
+      on = i;
+      lis.forEach((li, k) => li.classList.toggle('is-on', k === i));
+      zones.forEach((z) => z.classList.toggle('is-on', z.classList.contains('mtn__zone--' + (i + 1))));
+    };
+    const at = (e) => {
+      clearInterval(walk);
+      const r = m.getBoundingClientRect();
+      const t = Math.max(0, Math.min(0.999, (e.clientY - r.top) / r.height));
+      pick(n - 1 - Math.floor(t * n)); climb(t);
+      if (line) { line.setAttribute('transform', 'translate(0 ' + (t * 1000).toFixed(1) + ')'); line.classList.add('is-on'); }
+    };
+    m.addEventListener('pointermove', at, { passive: true });
+    m.addEventListener('pointerdown', at, { passive: true });
+    m.addEventListener('pointerleave', (e) => { if (e.pointerType !== 'mouse') return; pick(-1); if (line) line.classList.remove('is-on'); }, { passive: true });
+    // it climbs once by itself when it first comes into view
+    if (!still && 'IntersectionObserver' in window) {
+      const io = new IntersectionObserver((es) => es.forEach((e) => {
+        if (!e.isIntersecting) return;
+        io.disconnect();
+        let k = 0;
+        walk = setInterval(() => { if (k < n) { climb(1 - (k + 0.6) / n); pick(k++); } else { clearInterval(walk); pick(-1); } }, 700);
+      }), { threshold: 0.3 });
+      io.observe(m);
+    }
+  });
+
+  // the city photographs load as their section comes near
+  const cities = $$('.bg');
+  if ('IntersectionObserver' in window) {
+    const near = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('is-near');
+      near.unobserve(e.target);
+    }), { rootMargin: '900px 0px' });
+    cities.forEach((c) => near.observe(c));
+  } else {
+    cities.forEach((c) => c.classList.add('is-near'));
+  }
+
+  // the consultation sheet, one question at a time
+  const form = $('#cform');
+  if (!form) return;
+  const steps = $$('.step', form);
+  const lvs = $$('.lv', form);
+  const count = $('#cform-count'), help = $('#cform-help'), done = $('#cform-done'), status = $('#cform-status'), out = $('#cform-text');
+  let cur = 0, lv = 0, level = null;
+  const say = (t) => { help.textContent = t || ''; };
+  const showLv = (i) => { lv = i; lvs.forEach((b, k) => { b.hidden = k !== i; }); const ta = $('textarea', lvs[i]); if (ta) ta.focus({ preventScroll: true }); };
+  const show = (i, focus = true) => {
+    cur = i; say('');
+    steps.forEach((s, k) => { s.hidden = k !== i; });
+    count.textContent = (i + 1) + '/' + steps.length + '단계';
+    if (steps[i].dataset.step === 'level') { if (focus) showLv(lv); else lvs.forEach((b, k) => { b.hidden = k !== lv; }); }
+    else if (focus) { const f = $('input:not([type="radio"]):not([type="checkbox"]), textarea', steps[i]); if (f) f.focus({ preventScroll: true }); }
+  };
+  const bad = (el, msg) => { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', 'cform-help'); say(msg); el.focus(); return false; };
+  const ok = (el) => { el.removeAttribute('aria-invalid'); return true; };
+  const check = (key) => {
+    if (key === 'name') { const el = $('#f-name'); return el.value.trim().length >= 2 ? ok(el) : bad(el, '성함을 두 글자 이상 적어 주세요.'); }
+    if (key === 'phone') { const el = $('#f-phone'); return el.value.replace(/\D/g, '').length >= 9 ? ok(el) : bad(el, '연락처를 숫자로 적어 주세요. 예: 010-1234-5678'); }
+    return true;
+  };
+  form.addEventListener('click', (e) => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    if (b.hasAttribute('data-next')) { if (check(steps[cur].dataset.step)) show(cur + 1); }
+    else if (b.hasAttribute('data-prev')) { if (steps[cur].dataset.step === 'level' && lv > 0) { say(''); showLv(lv - 1); } else show(Math.max(0, cur - 1)); }
+    else if (b.hasAttribute('data-more')) {
+      const ta = $('textarea', lvs[lv]);
+      if (!ta.value.trim()) { say('답을 적어 주세요. 막혔다면 “여기까지입니다”를 누르면 됩니다.'); ta.focus(); return; }
+      say('');
+      if (lv < lvs.length - 1) showLv(lv + 1); else { level = lvs.length; show(cur + 1); }
+    }
+    else if (b.hasAttribute('data-stop')) { level = $('textarea', lvs[lv]).value.trim() ? lv + 1 : lv; show(cur + 1); }
+  });
+  form.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' || e.target.tagName !== 'INPUT' || e.target.type === 'checkbox' || e.target.type === 'radio') return;
+    const next = $('[data-next]', steps[cur]);
+    if (next && !steps[cur].hidden) { e.preventDefault(); next.click(); }
+  });
+  const sheet = () => {
+    const answers = lvs.map((b) => $('textarea', b).value.trim());
+    const n = level === null ? answers.reduce((m, a, k) => (a ? k + 1 : m), 0) : level;
+    const test = ($('input[name="test"]:checked', form) || {}).value || '없음';
+    const score = $('#f-score').value.trim();
+    const why = $$('input[name="why"]:checked', form).map((c) => c.value);
+    const more = $('#f-why').value.trim();
+    const lines = ['[거인영어 상담지]', '1. 성함: ' + $('#f-name').value.trim(), '2. 연락처: ' + $('#f-phone').value.trim(), '3. 영어 실력: ' + (n ? n + '단계까지 작성' : '1단계 전')];
+    answers.slice(0, n).forEach((a, k) => { if (a) lines.push('   ' + (k + 1) + ') ' + a); });
+    lines.push('4. 보유 성적: ' + (test === '없음' ? '없음' : (test + (score ? ' ' + score : ''))));
+    lines.push('5. 공부하려는 이유: ' + (why.length ? why.join(', ') : '선택 안 함'));
+    if (more) lines.push('   ' + more);
+    lines.push('확인: 교실에 반려견이 있는 것을 확인했습니다.');
+    return lines.join('\n');
+  };
+  const copy = async (t) => {
+    try { await navigator.clipboard.writeText(t); return true; }
+    catch (e) {
+      try { out.focus(); out.select(); const r = document.execCommand('copy'); out.setSelectionRange(0, 0); return r; } catch (e2) { return false; }
+    }
+  };
+  const finish = async (open) => {
+    const t = sheet();
+    out.value = t;
+    done.hidden = false;
+    const copied = await copy(t);
+    status.textContent = copied
+      ? '상담지를 복사했습니다. 오픈채팅 입력창을 길게 눌러 붙여넣기 하세요.'
+      : '자동 복사가 막혀 있습니다. 아래 내용을 직접 복사해 오픈채팅에 붙여넣어 주세요.';
+    done.scrollIntoView({ block: 'nearest', behavior: still ? 'auto' : 'smooth' });
+    if (copied && open) setTimeout(() => { try { window.open(CHAT, '_blank', 'noopener'); } catch (e) { /* the button stays */ } }, 1400);
+  };
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!check('name')) { show(0, false); $('#f-name').focus(); return; }
+    if (!check('phone')) { show(1, false); $('#f-phone').focus(); return; }
+    const dog = $('#f-dog');
+    if (!dog.checked) { say('교실에 반려견이 있다는 안내를 확인해 주세요.'); dog.focus(); return; }
+    say('');
+    finish(true);
+  });
+  $('#cform-copy').addEventListener('click', () => finish(false));
+  show(0, false);
+})();
+</script>
+<script type="module">
+// line figures that answer the pointer (Hairline, MIT). The page is complete without them.
+import { elevator, riffle } from './hairline.js';
+const stages = [...document.querySelectorAll('#stages > li')];
+const read = document.getElementById('floors-read');
+const names = stages.map((s) => s.querySelector('strong').textContent);
+const floorOf = (t) => (t === 'ground' ? 0 : (/^floor (\d)$/.exec(t) || [])[1] | 0 || -1);
+const made = [];
+const a = document.getElementById('fig-floors');
+const b = document.getElementById('fig-cards');
+// the titles the cards show, first card to eighth
+const cardTitles = ['단어장', '일기 쓰기와 풀이', '나혼자 과제검사', '제목 미정', '제목 미정', '제목 미정', '제목 미정', '제목 미정'];
+const cardRead = document.getElementById('cards-read');
+if (a) made.push([a, elevator(a, {
+  theme: 'dark', intensity: 0.6,
+  label: '네 층짜리 건물과 승강기. 가리키는 높이의 층으로 승강기가 움직입니다.',
+  onRead: (t) => {
+    const i = floorOf(t);
+    stages.forEach((s, k) => s.classList.toggle('is-on', k === i));
+    read.textContent = i < 0 ? '' : '지금 ' + names[i];
+  },
+})]);
+if (b) made.push([b, riffle(b, {
+  theme: 'dark', intensity: 0.6,
+  label: '카드 여덟 장이 꽂힌 상자. 가리키는 카드가 일어서고 앱 이름이 보입니다. 화살표 키로 넘길 수 있습니다.',
+  onRead: (t) => {
+    const n = parseInt(t, 10);
+    if (cardRead) cardRead.textContent = n >= 1 && cardTitles[n - 1] ? String(n).padStart(2, '0') + '  ' + cardTitles[n - 1] : '';
+  },
+})]);
+document.documentElement.classList.add('has-figs');
+// each figure walks itself for a few seconds when it scrolls into view, then rests until it is touched
+if ('IntersectionObserver' in window) {
+  const timers = new Map();
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    const f = made.find((m) => m[0] === e.target);
+    if (!f) return;
+    clearTimeout(timers.get(e.target));
+    f[1].update({ play: e.isIntersecting });
+    if (e.isIntersecting) timers.set(e.target, setTimeout(() => f[1].update({ play: false }), 9000));
+  }), { threshold: 0.6 });
+  made.forEach((m) => io.observe(m[0]));
+}
+</script>
+<script>
+// the film of the app plays, silent, only while it is on screen; the button under it stops and restarts it
+(() => {
+  const v = document.getElementById('app-film'); if (!v) return;
+  const btn = document.querySelector('[data-film-btn]');
+  let held = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const paint = () => { if (!btn) return; btn.classList.toggle('is-paused', v.paused); btn.setAttribute('aria-label', v.paused ? '영상 재생' : '영상 멈춤'); };
+  const go = () => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+  v.removeAttribute('controls'); v.muted = true;
+  v.addEventListener('play', paint); v.addEventListener('pause', paint);
+  if (btn) btn.addEventListener('click', () => { if (v.paused) { held = false; go(); } else { held = true; v.pause(); } });
+  if ('IntersectionObserver' in window) new IntersectionObserver((es) => { if (es[0].isIntersecting && !held) go(); else v.pause(); }, { threshold: 0.4 }).observe(v);
+  else if (!held) go();
+  paint();
+})();
+</script>
+</body>
+</html>
