@@ -1488,7 +1488,7 @@ html:not(.js) .step__nav--js { display: none; }
   const copy = async (t) => {
     try { await navigator.clipboard.writeText(t); return true; }
     catch (e) {
-      try { out.focus(); out.select(); const r = document.execCommand('copy'); out.setSelectionRange(0, 0); return r; } catch (e2) { return false; }
+      try { out.focus(); out.select(); out.setSelectionRange(0, out.value.length); const r = document.execCommand('copy'); out.setSelectionRange(0, 0); return r; } catch (e2) { return false; }
     }
   };
   const finish = async () => {
