@@ -146,6 +146,7 @@ a { text-decoration-color: var(--color-accent-text); }
 .tt__board { display: flex; flex-direction: column; }
 .tt__keys { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2xs); margin-top: auto; padding-top: var(--space-sm); }
 .tt__board .key { justify-content: center; min-width: 0; min-height: 34px; padding: 0 var(--space-2xs); font-size: var(--text-xs); white-space: nowrap; }
+@media (min-width: 60.01rem) and (max-width: 84rem) { .tt__keys { gap: var(--space-3xs); } .tt__board .key { flex-direction: column; gap: var(--space-2xs); min-height: 48px; padding: 0; letter-spacing: -0.04em; } }
 .tt__board .key:nth-child(2) .key__tip { left: 50%; right: auto; transform: translateX(-50%); }
 .tt__board .key:last-child .key__tip { left: auto; right: 0; }
 .key { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; padding: 0 var(--space-md) 0 var(--space-sm); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-control); background: transparent; color: var(--color-ink); font: 500 var(--text-sm)/1 var(--font-body); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
@@ -292,6 +293,16 @@ html:not(.js) .rv__nav { display: none; }
 .spec__line.is-play > span::before, .spec__line.is-play > span::after, .spec__line.is-play .d::before { animation: chunk-mark 480ms var(--ease-out) calc(var(--i, 0) * 130ms) backwards; }
 @keyframes chunk-pop { 0% { transform: translateY(0) scale(var(--s0, 1)); color: var(--color-ink); } 40% { transform: translateY(-0.4em) scale(1.06); } 72% { transform: translateY(0.07em); } }
 @keyframes chunk-mark { 0%, 40% { opacity: 0; } }
+.spec__say { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-md); margin-top: var(--space-lg); }
+.spec__btn { display: inline-flex; align-items: center; gap: var(--space-xs); width: auto; min-width: 6.5rem; padding: 0 var(--space-sm) 0 var(--space-xs); font-size: var(--text-sm); white-space: nowrap; }
+.spec__btn .i-stop, .spec__btn.is-on .i-play { display: none; }
+.spec__btn.is-on .i-stop { display: block; }
+.spec__note { color: var(--color-muted); font-size: var(--text-sm); }
+.spec__line.is-say > span { opacity: 0.28; }
+.spec__line.is-say > .is-said { opacity: 1; animation: chunk-pop 360ms var(--ease-out) backwards; }
+.spec__line.is-say > .is-said::before, .spec__line.is-say > .is-said::after, .spec__line.is-say > .is-said .d::before { animation: chunk-mark 360ms var(--ease-out) backwards; }
+.spec__line--plain.is-say > .is-said { color: var(--color-ink); animation: none; }
+html:not(.js) .spec__say { display: none; }
 .legend { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-lg) var(--gap-columns); margin: var(--space-xl) 0 0; }
 .legend > div { padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-muted); }
 .legend dt { color: var(--color-ink); font-weight: 700; }
@@ -393,11 +404,16 @@ html:not(.js) .rv__nav { display: none; }
 .has-figs .app__text { grid-column: 1 / 7; }
 .app__film { grid-column: 1 / -1; min-width: 0; max-width: 54rem; margin: 0; }
 .app__film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: var(--rule-hair) solid var(--color-rule); background: var(--color-paper-2); }
-.app__film-bar { display: flex; align-items: center; gap: var(--space-md); margin-top: var(--space-sm); }
-.app__film figcaption { color: var(--color-muted); font-size: var(--text-sm); }
+.app__film-bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-md); margin-top: var(--space-sm); }
+.app__film figcaption { flex: 1 1 18rem; min-width: 0; color: var(--color-muted); font-size: var(--text-sm); }
 .app__film-btn .i-play, .app__film-btn.is-paused .i-pause { display: none; }
 .app__film-btn.is-paused .i-play { display: block; }
 html:not(.js) .app__film-btn { display: none; }
+.app__film-snd { display: inline-flex; align-items: center; margin-left: calc(var(--space-xs) - var(--space-md)); gap: var(--space-xs); width: auto; padding: 0 var(--space-sm) 0 var(--space-xs); font-size: var(--text-sm); white-space: nowrap; }
+.app__film-snd .i-on, .app__film-snd.is-on .i-off { display: none; }
+.app__film-snd.is-on .i-on { display: block; }
+html.js .app__film video { cursor: pointer; }
+html:not(.js) .app__film-snd { display: none; }
 .app__text h3 { font-size: var(--text-2xl); }
 .app__text { position: relative; isolation: isolate; }
 .app__chill { position: absolute; z-index: -1; right: 0; top: 50%; width: min(48%, 30rem); height: auto; color: var(--color-ink); opacity: 0.3; transform: translateY(-50%); pointer-events: none; }
@@ -802,6 +818,7 @@ html:not(.js) .step__nav--js { display: none; }
 <div class="fit__col fit__col--yes">
 <h3 lang="en">Recommended</h3>
 <ul class="rows">
+<li><svg class="rows__ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18c5-5 5-13 0-18z"/></svg> <span class="nb">기본 언어교양을 갖추고 싶은 분,</span> <span class="nb">시야를 넓히고 싶은 분</span></li>
 <li><svg class="rows__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15a7 6 0 0 1 14 0z"/><path d="M17.5 12.8c1-2 4.5-2 4.5.4c0 1.2-1.2 1.8-4 1.8"/><path d="M7.5 15v3M14.5 15v3M4 15l-2 1"/><path d="M8 11.5l3-2.2 3 2.2"/></svg> 천천히 제대로 배우고 싶은 분</li>
 <li><svg class="rows__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 11h7M9 14.5h7M9 18h4"/></svg> 시험공부식 영어의 한계를 느끼는 분</li>
 <li><svg class="rows__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5c2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z"/><path d="M12 6.5v13"/></svg> 영어를 일상의 루틴이자 평생의 교양으로 하고 싶은 분</li>
@@ -884,11 +901,13 @@ html:not(.js) .step__nav--js { display: none; }
 </div>
 <div class="spec" role="tabpanel" id="spec-before" aria-labelledby="tab-before">
 <p class="spec__label">철자만 정확히 읽으면 그만? 그렇지 않습니다.</p>
-<p class="spec__line spec__line--plain" lang="en">I’m learning English for a better life, and I’ll try my best.</p>
+<p class="spec__line spec__line--plain" lang="en"><span>I’m</span> <span>learning</span> <span>English</span> <span>for</span> <span>a</span> <span>better</span> <span>life,</span> <span>and</span> <span>I’ll</span> <span>try</span> <span>my</span> <span>best.</span></p>
+<div class="spec__say"><button class="rv__btn spec__btn" type="button" data-say="media/say-before.mp3" data-at="0.05 0.42 0.91 1.56 1.93 2.08 2.49 3.25 3.59 3.94 4.22 4.49"><svg class="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><svg class="i-stop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 7h10v10H7z"/></svg><span>들어보기</span></button><span class="spec__note">AI 합성 음성</span></div>
 </div>
 <div class="spec" role="tabpanel" id="spec-after" aria-labelledby="tab-after">
 <p class="spec__label">한 문장을 읽더라도, 제대로.</p>
 <p class="spec__line" lang="en"><span class="fw">I’m</span> <span class="cw">learning</span> <span class="st"><span class="d">E</span><span class="d">N</span></span><span class="cw">glish</span> <span class="fw">for</span> <span class="fw fw--a">a</span> <span class="cw">better</span> <span class="cw">life,</span> <span class="fw">and</span> <span class="fw">I’ll</span> <span class="fw2">try</span> <span class="fw2">my</span> <span class="st"><span class="d">B</span><span class="d">E</span><span class="d">S</span><span class="d">T</span></span>.</p>
+<div class="spec__say"><button class="rv__btn spec__btn" type="button" data-say="media/say-after-2.mp3" data-at="0.04 0.22 0.64 0.88 1.25 1.39 1.47 1.82 2.43 2.61 2.83 3.01 3.23"><svg class="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><svg class="i-stop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 7h10v10H7z"/></svg><span>들어보기</span></button><span class="spec__note">AI 합성 음성</span></div>
 </div>
 </div>
 <div class="course course--2" id="course2">
@@ -913,12 +932,13 @@ html:not(.js) .step__nav--js { display: none; }
 <svg class="app__chill" hidden viewBox="0 0 400 200" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><g fill="var(--color-paper)"><path d="M40 186V80q0-12 12-12h6q12 0 12 12v60"/><path d="M70 140h290q10 0 10 10v18H70zM40 168h30M78 168v18M362 168v18"/><path d="M78 140q-4-22 16-24h36q16 2 12 24z"/><path d="M212 124H346L352 110Q358 107 360 114L358 138H212Z"/><path d="M214 120L266 86Q274 81 278 90L322 128Q328 138 318 138H300L268 106L228 138Z"/><path d="M128 112Q170 102 216 116L222 138H130Z"/><path d="M142 120L110 82Q102 72 94 80L90 102L98 105L102 88L132 125Z"/><circle cx="112" cy="106" r="14"/><path d="M116 89A17 17 0 0 0 100 119" fill="none" stroke-width="3"/><ellipse cx="108" cy="108" rx="5" ry="7"/><path d="M116 100q2-2 4 0M118 108q4 3 7-2" fill="none"/><path d="M146 114L178 116Q187 118 185 110L178 80L170 81L175 108L148 124Z"/><rect x="160" y="50" width="15" height="26" rx="3" transform="rotate(-30 167 63)"/><circle cx="174" cy="80" r="5"/></g><path d="M62 62V46l9-3v16M196 40V26l8-2v13"/><circle cx="59" cy="62" r="3"/><circle cx="68" cy="59" r="3"/><circle cx="193" cy="40" r="3"/><circle cx="201" cy="37" r="3"/></svg><svg hidden><defs><path id="ch-torso" d="M120 122L208 128"/><path id="ch-leg1" d="M205 128L262 96L318 128"/><path id="ch-leg2" d="M205 132L352 133"/><path id="ch-arm1" d="M122 116L92 72L84 98"/><path id="ch-arm2" d="M130 120L162 102L142 70"/></defs><path d="M30 190V70q0-10 10-10h8q10 0 10 10v70"/><path d="M58 140h314q8 0 8 8v22H58M30 170h28M64 170v20M372 170v20"/><path d="M64 140q-4-24 18-26h42q14 2 10 26"/><g><use href="#ch-leg1" stroke-width="13"/><use href="#ch-leg2" stroke-width="13"/><use href="#ch-torso" stroke-width="27"/><use href="#ch-arm1" stroke-width="10"/><use href="#ch-arm2" stroke-width="10"/></g><g stroke="var(--color-paper)"><use href="#ch-leg1" stroke-width="10"/><use href="#ch-leg2" stroke-width="10"/><use href="#ch-torso" stroke-width="24"/><use href="#ch-arm1" stroke-width="7"/><use href="#ch-arm2" stroke-width="7"/></g><circle cx="100" cy="100" r="15" fill="var(--color-paper)"/><path d="M105 95q2-2 4 0M104 106q5 4 9-2"/><path d="M97 94C96 80 79 81 84 98" stroke-width="3"/><ellipse cx="96" cy="102" rx="5" ry="7" fill="var(--color-paper)"/><rect x="127" y="50" width="28" height="16" rx="3" fill="var(--color-paper)" transform="rotate(-25 141 58)"/><path d="M62 62V46l9-3v16M178 40V26l8-2v13"/><circle cx="59" cy="62" r="3"/><circle cx="68" cy="59" r="3"/><circle cx="175" cy="40" r="3"/><circle cx="183" cy="37" r="3"/></svg><p class="head__q">단어장? 일기장? 사지마!</p><h3><span class="nb">거인영어 전용 학습App</span></h3><p class="lead">현업의 모든 경력과 노하우의 집약체.<br>모든 과제와 학습은 이 곳에서!<br><strong class="app__punch">우린 이제 누워서 공부한다!</strong></p>
 </div>
 <figure class="app__film">
-<video id="app-film" muted loop playsinline controls preload="metadata" poster="media/app-film-45.webp" width="1280" height="720" aria-label="거인영어 학습 App을 실제로 쓰는 45초 영상. 화면 왼쪽에는 여러 앱이 작은 칸 넷에서 동시에 돌아가고, 오른쪽 큰 칸에는 단어장 플래시카드와 작문·4지선다 테스트, 매일 3줄 일기 쓰기와 빈칸 풀이, 나혼자 과제검사, 과제 Reading Helper의 Chunking과 녹음, Shadowing Helper의 스크립트와 딕테이션, 고난도 구어체 단어장이 차례로 나옵니다. 소리는 없습니다.">
-<source src="media/app-film-45.mp4" type="video/mp4">
-<source src="media/app-film-45.webm" type="video/webm">
+<video id="app-film" muted loop playsinline controls preload="metadata" poster="media/app-film-60.webp" width="1600" height="900" aria-label="거인영어 학습 App을 실제로 쓰는 60초 영상. 여러 사람이 서로 다른 앱을 동시에 쓰는 화면이 나뉘었다 합쳐지며 단어장의 발음 듣기와 분류 라벨, 작문과 4지선다 테스트, 고난도 구어체 단어장, 매일 3줄 일기, Chunking의 강세와 연음 표시, 녹음, 딕테이션, 나혼자 과제검사가 차례로 나오고, 전체 진도가 100%까지 올라가며 끝납니다. 처음에는 소리 없이 재생되며, 소리 켜기를 누르면 앱 효과음과 영어 음성이 처음부터 나옵니다.">
+<source src="media/app-film-60-s.mp4" type="video/mp4" media="(max-width: 48rem)">
+<source src="media/app-film-60.mp4" type="video/mp4">
 </video>
 <div class="app__film-bar">
 <button class="rv__btn app__film-btn" type="button" data-film-btn aria-label="영상 멈춤"><svg class="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg><svg class="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></button>
+<button class="rv__btn app__film-snd" type="button" data-film-snd><svg class="i-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg><svg class="i-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9.5a3.6 3.6 0 0 1 0 5M18.3 7a7.2 7.2 0 0 1 0 10"/></svg><span>소리 켜기</span></button>
 <figcaption>외주없이 직접 고민하며 개발했습니다. 실제 App화면을 그대로 담았습니다.</figcaption>
 </div>
 </figure>
@@ -1158,7 +1178,7 @@ html:not(.js) .step__nav--js { display: none; }
 </div>
 <p class="legal">거인영어 theGiantabc. 대표 이형근. 사업자등록번호 <span class="nb">217-34-00694</span>.</p>
 <p class="legal">거인영어는 성인 대상 소규모 영어회화 레슨을 제공하는 일반과세 사업자이며, 교육청 등록 또는 신고 대상 시설이 아닙니다.</p>
-<p class="legal">사진: Andreas Niendorf, Max Bender, Keith Wong, Henning Witzel, Andrea Leopardi, Artem Sapegin, Yves Scheuber, Andre Benz (Unsplash).</p>
+<p class="legal">사진: Andreas Niendorf, Max Bender, Keith Wong, Henning Witzel, Andrea Leopardi, Artem Sapegin, Yves Scheuber, Andre Benz, Jakub Żerdzicki (Unsplash).</p>
 </div></footer>
 
 <script>
@@ -1526,19 +1546,66 @@ html:not(.js) .step__nav--js { display: none; }
 </script>
 <script>document.documentElement.classList.add('has-figs')</script>
 <script>
-// the film of the app plays, silent, only while it is on screen; the button under it stops and restarts it
+// the film of the app plays only while it is on screen. It starts silent, as browsers ask; the second button, or a tap on the film, plays it once from the top with its sound
 (() => {
   const v = document.getElementById('app-film'); if (!v) return;
-  const btn = document.querySelector('[data-film-btn]');
+  const btn = document.querySelector('[data-film-btn]'), snd = document.querySelector('[data-film-snd]');
   let held = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const paint = () => { if (!btn) return; btn.classList.toggle('is-paused', v.paused); btn.setAttribute('aria-label', v.paused ? '영상 재생' : '영상 멈춤'); };
-  const go = () => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+  const paint = () => {
+    if (btn) { btn.classList.toggle('is-paused', v.paused); btn.setAttribute('aria-label', v.paused ? '영상 재생' : '영상 멈춤'); }
+    if (snd) { snd.classList.toggle('is-on', !v.muted); snd.lastElementChild.textContent = v.muted ? '소리 켜기' : '소리 끄기'; }
+  };
+  const hush = () => { v.muted = true; v.loop = true; paint(); };
+  const go = () => { const p = v.play(); if (p && p.catch) p.catch((e) => { if (e && e.name === 'NotAllowedError' && !v.muted) { hush(); const q = v.play(); if (q && q.catch) q.catch(() => {}); } }); };
+  const sound = () => { if (!v.muted) { hush(); return; } v.muted = false; v.loop = false; v.currentTime = 0; held = false; go(); paint(); };
   v.removeAttribute('controls'); v.muted = true;
-  v.addEventListener('play', paint); v.addEventListener('pause', paint);
+  v.addEventListener('play', paint); v.addEventListener('pause', paint); v.addEventListener('volumechange', paint);
+  v.addEventListener('ended', () => { hush(); v.currentTime = 0; go(); });
   if (btn) btn.addEventListener('click', () => { if (v.paused) { held = false; go(); } else { held = true; v.pause(); } });
+  if (snd) snd.addEventListener('click', sound);
+  v.addEventListener('click', sound);
   if ('IntersectionObserver' in window) new IntersectionObserver((es) => { if (es[0].isIntersecting && !held) go(); else v.pause(); }, { threshold: 0.4 }).observe(v);
   else if (!held) go();
   paint();
+})();
+</script>
+<script>
+// the Chunking card, heard: one learner reads the sentence before and after. Each word lights up as it is said, and its mark is drawn with it.
+// Once a visitor has listened, changing the tab plays the other side
+(() => {
+  const all = [...document.querySelectorAll('[data-say]')]; if (!all.length) return;
+  const au = new Audio(), film = document.getElementById('app-film');
+  let now = null, raf = 0, heard = false;
+  const of = (b) => { const line = b.closest('.spec').querySelector('.spec__line'); return { line, words: [...line.children], at: b.dataset.at.split(' ').map(Number) }; };
+  const stop = () => {
+    cancelAnimationFrame(raf); if (!now) return;
+    const p = of(now); p.line.classList.remove('is-say'); p.words.forEach((w) => w.classList.remove('is-said'));
+    now.classList.remove('is-on'); now.lastElementChild.textContent = '들어보기'; now = null; au.pause();
+  };
+  const tick = () => {
+    if (!now) return;
+    const p = of(now), t = au.currentTime;
+    if (t > 0) p.words.forEach((w, i) => { if (t + 0.03 >= p.at[i]) w.classList.add('is-said'); });
+    raf = requestAnimationFrame(tick);
+  };
+  const play = (b) => {
+    stop(); now = b; heard = true;
+    if (film && !film.muted) { film.muted = true; film.loop = true; }
+    const line = of(b).line; line.classList.remove('is-play'); line.classList.add('is-say');
+    b.classList.add('is-on'); b.lastElementChild.textContent = '멈추기';
+    au.src = b.dataset.say;
+    const q = au.play(); if (q && q.catch) q.catch((e) => { if (e.name !== 'AbortError' && now === b) stop(); });
+    raf = requestAnimationFrame(tick);
+  };
+  au.addEventListener('ended', stop);
+  all.forEach((b) => {
+    b.addEventListener('click', () => (now === b ? stop() : play(b)));
+    const panel = b.closest('.spec'); let off = panel.classList.contains('is-off');
+    new MutationObserver(() => {
+      const o = panel.classList.contains('is-off'); if (o === off) return; off = o;
+      if (o) { if (now === b) stop(); } else if (heard) play(b);
+    }).observe(panel, { attributes: true, attributeFilter: ['class'] });
+  });
 })();
 </script>
 <script>document.getElementById('cform').addEventListener('focusin',function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500&display=swap';document.head.appendChild(l)},{once:true})</script>
